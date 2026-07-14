@@ -1,902 +1,2375 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>For Shabana — A Little Universe Made With Love</title>
-<meta name="description" content="A small digital surprise filled with love, memories, duas, and heartfelt feelings, made by Zaid for Shabana.">
-<meta name="theme-color" content="#46101F">
-<meta name="robots" content="noindex, nofollow">
-<meta property="og:type" content="website">
-<meta property="og:title" content="For Shabana — A Little Universe Made With Love">
-<meta property="og:description" content="A small digital surprise filled with love, memories, duas, and heartfelt feelings, made by Zaid for Shabana.">
-<meta property="og:image" content="couple.jpg">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23C6A15B' d='M16 28S3 20 3 11.5 9 3 16 9c7-6 13 0 13 2.5S16 28 16 28Z'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="couple.jpg" fetchpriority="high">
-<style>
-/* ==================================================================
-   1. DESIGN TOKENS
-   ================================================================== */
-:root{
-  --cream:#FBF4EC;
-  --cream-soft:#F6ECDD;
-  --champagne:#EFDEBE;
-  --rose:#E6BAB3;
-  --rose-deep:#C48D87;
-  --burgundy:#6B2338;
-  --burgundy-deep:#46101F;
-  --plum:#2B1424;
-  --night:#1B0B16;
-  --gold:#C6A15B;
-  --gold-light:#E9CE93;
-  --text-dark:#3B2531;
-  --text-muted:#7C6570;
-  --text-light:#FBF4EC;
-  --text-light-muted:rgba(251,244,236,.75);
-  --glass:rgba(255,248,240,.55);
-  --glass-strong:rgba(255,248,240,.78);
-  --glass-border:rgba(255,255,255,.5);
-  --glass-dark:rgba(46,21,39,.55);
-  --glass-dark-border:rgba(255,255,255,.14);
-  --radius-lg:28px;
-  --radius-md:18px;
-  --radius-sm:10px;
-  --shadow-soft:0 25px 55px -20px rgba(70,16,31,.35);
-  --font-heading:'Playfair Display',Georgia,serif;
-  --font-body:'Manrope','Segoe UI',sans-serif;
-  --font-script:'Great Vibes',cursive;
-  --ease-soft:cubic-bezier(.22,.61,.36,1);
-}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>For Shabana — A Softer Next Chapter</title>
+  <meta name="description" content="A private digital apology, filled with honesty, warmth, memories and duas — made by Zaid for Shabana.">
+  <meta name="theme-color" content="#2a0d1c">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="For Shabana — A Softer Next Chapter">
+  <meta property="og:description" content="A sincere little space made with love, accountability, respect and hope.">
+  <meta property="og:image" content="couple.jpg">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 
-/* ==================================================================
-   2. RESET & BASE
-   ================================================================== */
-*,*::before,*::after{box-sizing:border-box;}
-html{scroll-behavior:smooth;}
-html.no-scroll{overflow:hidden;}
-body{
-  margin:0;
-  min-height:100vh;
-  overflow-x:hidden;
-  background:var(--cream);
-  color:var(--text-dark);
-  font-family:var(--font-body);
-  font-size:16px;
-  line-height:1.65;
-  -webkit-font-smoothing:antialiased;
-}
-img{max-width:100%;display:block;}
-button{font-family:inherit;}
-h1,h2,h3,p,blockquote,ol,ul{margin:0;}
-section{padding:clamp(3.5rem,9vw,6rem) 0;}
-a{color:inherit;}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="couple.jpg" fetchpriority="high">
 
-/* ==================================================================
-   3. UTILITIES / LAYOUT
-   ================================================================== */
-.container{width:100%;max-width:1100px;margin:0 auto;padding:0 clamp(1.25rem,5vw,3rem);}
-.visually-hidden{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
-.eyebrow{font-weight:700;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--rose-deep);margin:0 0 .75rem;}
-.eyebrow--light{color:var(--gold-light);}
-.section-heading{font-family:var(--font-heading);font-weight:600;font-size:clamp(1.7rem,4.6vw,2.5rem);color:var(--text-dark);margin:0 0 1rem;line-height:1.25;}
-.section-heading--light{color:var(--text-light);}
-.section-subtitle{font-size:clamp(1rem,2.4vw,1.1rem);color:var(--text-muted);margin:0 0 2.5rem;max-width:40rem;}
-.script-accent{font-family:var(--font-script);font-size:1.35em;color:var(--rose-deep);display:inline-block;margin-right:.12em;}
-.text-center{text-align:center;}
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%23f7d59d'/%3E%3Cstop offset='1' stop-color='%23be7892'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill='url(%23g)' d='M32 55S7 41 7 22.5C7 11 20 7 32 19 44 7 57 11 57 22.5 57 41 32 55 32 55Z'/%3E%3C/svg%3E">
 
-/* ==================================================================
-   4. BUTTONS
-   ================================================================== */
-.btn-primary{
-  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
-  padding:.95rem 2.1rem;min-height:48px;border:none;border-radius:999px;
-  background:linear-gradient(135deg,var(--gold-light),var(--gold));
-  color:var(--burgundy-deep);font-weight:700;font-size:clamp(.95rem,2.4vw,1.05rem);
-  letter-spacing:.02em;cursor:pointer;box-shadow:var(--shadow-soft);
-  transition:transform .35s var(--ease-soft),box-shadow .35s var(--ease-soft),filter .35s;
-}
-.btn-primary:hover{transform:translateY(-3px);filter:brightness(1.05);}
-.btn-primary:active{transform:translateY(-1px) scale(.98);}
-.btn-primary:focus-visible{outline:2px solid var(--gold-light);outline-offset:4px;}
+  <style>
+    /* ================================================================
+       01. DESIGN SYSTEM
+       ================================================================ */
+    :root {
+      --ivory: #fffaf4;
+      --cream: #f8efe6;
+      --cream-2: #f3e5dc;
+      --blush: #eec7c7;
+      --rose: #d89baa;
+      --rose-deep: #b96d87;
+      --wine: #6c2843;
+      --wine-deep: #431326;
+      --plum: #2a0d1c;
+      --night: #140810;
+      --gold: #d4ad68;
+      --gold-soft: #f0d59c;
+      --teal-reflection: #5b9893;
 
-a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px;}
+      --ink: #3a2430;
+      --muted: #7b6470;
+      --light: #fff8f0;
+      --light-muted: rgba(255, 248, 240, .76);
 
-/* ==================================================================
-   5. WELCOME OVERLAY
-   ================================================================== */
-@keyframes gradient-shift{0%,100%{background-position:0% 50%;}50%{background-position:100% 50%;}}
-@keyframes petal-fall{0%{transform:translateY(-10%) translateX(0) rotate(0deg);opacity:0;}8%{opacity:.8;}100%{transform:translateY(115vh) translateX(24px) rotate(200deg);opacity:0;}}
-@keyframes bokeh-float{0%,100%{transform:translateY(0) scale(1);}50%{transform:translateY(-16px) scale(1.06);}}
-@keyframes twinkle{0%,100%{opacity:.15;transform:scale(.75);}50%{opacity:1;transform:scale(1.25);}}
-@keyframes heartbeat-glow{0%,100%{box-shadow:0 0 0 0 rgba(198,161,91,.45),var(--shadow-soft);}50%{box-shadow:0 0 0 16px rgba(198,161,91,0),var(--shadow-soft);}}
-@keyframes caret-blink{0%,49%{opacity:1;}50%,100%{opacity:0;}}
+      --glass-light: rgba(255, 250, 244, .58);
+      --glass-light-strong: rgba(255, 250, 244, .78);
+      --glass-dark: rgba(43, 14, 30, .56);
+      --glass-dark-strong: rgba(30, 8, 20, .74);
+      --glass-border: rgba(255, 255, 255, .52);
+      --glass-border-dark: rgba(255, 255, 255, .14);
 
-.welcome-overlay{
-  position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;
-  overflow:hidden;padding:1.5rem;
-  padding-top:max(1.5rem,env(safe-area-inset-top));
-  padding-bottom:max(1.5rem,env(safe-area-inset-bottom));
-  background:linear-gradient(135deg,var(--night),var(--burgundy-deep) 45%,var(--plum) 100%);
-  background-size:200% 200%;
-  animation:gradient-shift 14s ease-in-out infinite;
-  transition:opacity 1.2s var(--ease-soft),visibility 1.2s var(--ease-soft);
-}
-.welcome-overlay.is-hidden{opacity:0;visibility:hidden;pointer-events:none;}
-.ambient{position:absolute;inset:0;z-index:1;pointer-events:none;}
-.petal{position:absolute;top:-6%;width:10px;height:14px;background:linear-gradient(160deg,var(--rose),var(--rose-deep));border-radius:60% 40% 60% 40%/70% 60% 40% 30%;opacity:.75;animation:petal-fall linear infinite;will-change:transform;}
-.petal--1{left:6%;animation-duration:15s;animation-delay:0s;}
-.petal--2{left:18%;animation-duration:19s;animation-delay:2.4s;}
-.petal--3{left:30%;animation-duration:13s;animation-delay:5s;}
-.petal--4{left:46%;animation-duration:21s;animation-delay:1s;}
-.petal--5{left:60%;animation-duration:16s;animation-delay:6.5s;}
-.petal--6{left:74%;animation-duration:18s;animation-delay:3.2s;}
-.petal--7{left:86%;animation-duration:14s;animation-delay:7.8s;}
-.petal--8{left:94%;animation-duration:20s;animation-delay:.6s;}
-.bokeh{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(230,190,120,.35),transparent 70%);filter:blur(1px);animation:bokeh-float ease-in-out infinite;}
-.bokeh--1{width:140px;height:140px;top:12%;left:8%;animation-duration:9s;animation-delay:0s;}
-.bokeh--2{width:100px;height:100px;top:60%;left:78%;animation-duration:11s;animation-delay:1.5s;}
-.bokeh--3{width:90px;height:90px;top:75%;left:15%;animation-duration:8s;animation-delay:3s;}
-.bokeh--4{width:120px;height:120px;top:20%;left:70%;animation-duration:10s;animation-delay:2s;}
-.spark{position:absolute;width:3px;height:3px;border-radius:50%;background:var(--gold-light);box-shadow:0 0 6px 1px var(--gold-light);animation:twinkle ease-in-out infinite;}
-.spark--1{top:15%;left:20%;animation-duration:3.2s;animation-delay:.2s;}
-.spark--2{top:24%;left:82%;animation-duration:2.6s;animation-delay:1s;}
-.spark--3{top:65%;left:12%;animation-duration:3.6s;animation-delay:.6s;}
-.spark--4{top:78%;left:88%;animation-duration:2.8s;animation-delay:1.8s;}
-.spark--5{top:40%;left:50%;animation-duration:3s;animation-delay:2.4s;}
-.spark--6{top:10%;left:60%;animation-duration:2.4s;animation-delay:1.3s;}
+      --shadow-soft: 0 28px 80px -34px rgba(67, 19, 38, .46);
+      --shadow-deep: 0 40px 100px -38px rgba(12, 4, 10, .78);
+      --shadow-glow: 0 0 48px rgba(212, 173, 104, .2);
 
-.welcome-content{position:relative;z-index:2;max-width:30rem;text-align:center;color:var(--text-light);}
-.welcome-title{font-family:var(--font-script);font-weight:400;font-size:clamp(2.6rem,11vw,4.2rem);margin:0 0 .5rem;color:var(--gold-light);text-shadow:0 0 30px rgba(198,161,91,.4);}
-.welcome-subtitle{font-family:var(--font-heading);font-weight:500;font-size:clamp(1.1rem,3.4vw,1.4rem);margin:0 0 .75rem;}
-.welcome-line{font-size:clamp(.9rem,2.6vw,1rem);color:var(--text-light-muted);margin:0 0 2.25rem;min-height:1.5em;}
-.welcome-line.is-typing::after{content:'';display:inline-block;width:1px;height:1em;background:currentColor;margin-left:2px;vertical-align:-2px;animation:caret-blink 1s steps(1) infinite;}
-.welcome-btn{position:relative;z-index:2;animation:heartbeat-glow 2.6s ease-in-out infinite;}
-.welcome-btn:hover{transform:translateY(-3px);}
+      --radius-xl: 34px;
+      --radius-lg: 26px;
+      --radius-md: 18px;
+      --radius-sm: 12px;
 
-/* ==================================================================
-   6. FIXED UI (progress bar, music pill, back-to-top, cursor glow)
-   ================================================================== */
-.scroll-progress{position:fixed;top:0;left:0;width:100%;height:3px;background:rgba(70,16,31,.08);z-index:900;}
-.scroll-progress span{display:block;height:100%;width:0%;background:linear-gradient(90deg,var(--gold),var(--rose-deep));}
+      --font-display: "Cormorant Garamond", Georgia, serif;
+      --font-body: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --font-script: "Great Vibes", cursive;
+      --ease: cubic-bezier(.22, .61, .36, 1);
+    }
 
-.music-pill{
-  position:fixed;right:max(1.1rem,env(safe-area-inset-right));bottom:max(1.1rem,env(safe-area-inset-bottom));
-  z-index:800;display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1.1rem;
-  border:1px solid var(--glass-border);border-radius:999px;background:var(--glass);
-  backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);
-  color:var(--burgundy-deep);font-size:.85rem;font-weight:600;cursor:pointer;
-  opacity:0;transform:translateY(12px);pointer-events:none;
-  transition:opacity .6s var(--ease-soft),transform .6s var(--ease-soft);
-}
-.music-pill.is-visible{opacity:1;transform:none;pointer-events:auto;}
-.music-icon svg{width:18px;height:18px;display:block;}
-.music-icon .icon-pause{display:none;}
-.music-pill.is-playing .icon-play{display:none;}
-.music-pill.is-playing .icon-pause{display:block;}
+    /* ================================================================
+       02. RESET / BASE
+       ================================================================ */
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    html.no-scroll { overflow: hidden; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      overflow-x: hidden;
+      background: var(--ivory);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: 9998;
+      pointer-events: none;
+      opacity: .034;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E");
+      mix-blend-mode: multiply;
+    }
+    img { display: block; max-width: 100%; }
+    button, input, textarea { font: inherit; }
+    button { color: inherit; }
+    a { color: inherit; }
+    h1, h2, h3, p, blockquote, ol, ul { margin: 0; }
+    section { position: relative; padding: clamp(4.5rem, 10vw, 8rem) 0; }
+    ::selection { color: var(--wine-deep); background: var(--gold-soft); }
 
-.back-to-top{
-  position:fixed;left:max(1.1rem,env(safe-area-inset-left));bottom:max(1.1rem,env(safe-area-inset-bottom));
-  z-index:800;width:46px;height:46px;border-radius:50%;border:1px solid rgba(198,161,91,.35);
-  background:var(--cream-soft);color:var(--burgundy);display:flex;align-items:center;justify-content:center;
-  cursor:pointer;opacity:0;transform:translateY(12px);pointer-events:none;box-shadow:var(--shadow-soft);
-  transition:opacity .5s var(--ease-soft),transform .5s var(--ease-soft);
-}
-.back-to-top.is-visible{opacity:1;transform:none;pointer-events:auto;}
-.back-to-top svg{width:20px;height:20px;}
+    .container {
+      width: min(1140px, calc(100% - 2.2rem));
+      margin-inline: auto;
+    }
+    .container--narrow { width: min(820px, calc(100% - 2.2rem)); }
+    .visually-hidden {
+      position: absolute !important;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    .text-center { text-align: center; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: .55rem;
+      margin-bottom: .8rem;
+      color: var(--rose-deep);
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before,
+    .eyebrow::after {
+      content: "";
+      width: 22px;
+      height: 1px;
+      background: currentColor;
+      opacity: .55;
+    }
+    .eyebrow--light { color: var(--gold-soft); }
+    .heading {
+      color: var(--ink);
+      font-family: var(--font-display);
+      font-size: clamp(2.15rem, 6vw, 4rem);
+      font-weight: 600;
+      line-height: 1.02;
+      letter-spacing: -.025em;
+    }
+    .heading--light { color: var(--light); }
+    .subheading {
+      max-width: 700px;
+      margin: 1.15rem auto 0;
+      color: var(--muted);
+      font-size: clamp(1rem, 2.2vw, 1.12rem);
+    }
+    .subheading--light { color: var(--light-muted); }
+    .script {
+      font-family: var(--font-script);
+      color: var(--rose-deep);
+      font-weight: 400;
+    }
 
-.cursor-glow{position:fixed;top:0;left:0;width:26px;height:26px;border-radius:50%;background:radial-gradient(circle,rgba(198,161,91,.55),transparent 70%);pointer-events:none;z-index:9999;mix-blend-mode:multiply;}
+    /* ================================================================
+       03. REUSABLE GLASS / BUTTONS
+       ================================================================ */
+    .glass-panel,
+    .glass-card,
+    .glass-photo-frame {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      border: 1px solid var(--glass-border);
+      background: linear-gradient(145deg, rgba(255, 255, 255, .62), rgba(255, 246, 239, .34));
+      box-shadow: var(--shadow-soft), inset 0 1px 0 rgba(255, 255, 255, .72);
+      backdrop-filter: blur(24px) saturate(145%);
+      -webkit-backdrop-filter: blur(24px) saturate(145%);
+    }
+    .glass-panel::before,
+    .glass-card::before,
+    .glass-photo-frame::before {
+      content: "";
+      position: absolute;
+      inset: -40% -20% auto;
+      height: 62%;
+      z-index: -1;
+      pointer-events: none;
+      background: linear-gradient(115deg, transparent 24%, rgba(255, 255, 255, .38) 48%, transparent 70%);
+      transform: translateX(-65%) rotate(8deg);
+      animation: glass-shine 11s var(--ease) infinite;
+    }
+    .glass-panel--dark,
+    .glass-card--dark {
+      border-color: var(--glass-border-dark);
+      color: var(--light);
+      background: linear-gradient(145deg, rgba(73, 24, 48, .62), rgba(20, 7, 16, .52));
+      box-shadow: var(--shadow-deep), inset 0 1px 0 rgba(255, 255, 255, .12);
+    }
+    .glass-panel { border-radius: var(--radius-xl); }
+    .glass-card { border-radius: var(--radius-lg); }
 
-@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
-  .music-pill,.feeling-card,.dua-card{background:var(--cream-soft);}
-}
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .65rem;
+      min-height: 50px;
+      padding: .92rem 1.55rem;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      cursor: pointer;
+      font-weight: 700;
+      letter-spacing: .01em;
+      text-decoration: none;
+      transition: transform .34s var(--ease), box-shadow .34s var(--ease), filter .34s var(--ease), background .34s var(--ease);
+    }
+    .btn:hover { transform: translateY(-3px); }
+    .btn:active { transform: translateY(-1px) scale(.985); }
+    .btn--primary {
+      color: var(--wine-deep);
+      background: linear-gradient(135deg, var(--gold-soft), var(--gold));
+      box-shadow: 0 16px 38px -16px rgba(133, 82, 20, .55), inset 0 1px 0 rgba(255, 255, 255, .75);
+    }
+    .btn--primary:hover { filter: brightness(1.04); box-shadow: 0 22px 46px -16px rgba(133, 82, 20, .64); }
+    .btn--glass {
+      color: var(--wine-deep);
+      border-color: rgba(108, 40, 67, .14);
+      background: rgba(255, 250, 244, .54);
+      box-shadow: 0 16px 40px -26px rgba(67, 19, 38, .55), inset 0 1px 0 rgba(255, 255, 255, .8);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+    .btn svg { width: 19px; height: 19px; flex: 0 0 auto; }
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid rgba(212, 173, 104, .72);
+      outline-offset: 4px;
+    }
 
-/* ==================================================================
-   7. HERO
-   ================================================================== */
-@keyframes float-y{0%,100%{transform:translateY(0);}50%{transform:translateY(-10px);}}
-.hero{position:relative;background:var(--cream);overflow:hidden;padding-top:clamp(2.5rem,8vw,5rem);}
-.hero-grid{display:grid;gap:2.5rem;align-items:center;}
-.hero-image-wrap{perspective:1000px;animation:float-y 6s ease-in-out infinite;opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease-soft),transform .9s var(--ease-soft);}
-.hero-image-wrap.is-visible{opacity:1;transform:none;}
-.hero-image-frame{
-  position:relative;border-radius:var(--radius-lg);overflow:hidden;aspect-ratio:4/5;max-width:420px;margin:0 auto;
-  border:3px solid var(--gold);box-shadow:var(--shadow-soft),0 0 0 8px rgba(198,161,91,.12);
-  transform-style:preserve-3d;transition:transform .4s var(--ease-soft);
-}
-.hero-photo{width:100%;height:100%;object-fit:cover;object-position:center 25%;}
-.hero-text{text-align:center;opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease-soft) .15s,transform .9s var(--ease-soft) .15s;}
-.hero-text.is-visible{opacity:1;transform:none;}
-.hero-heading{font-family:var(--font-heading);font-weight:500;font-style:italic;font-size:clamp(1.6rem,5vw,2.3rem);line-height:1.45;color:var(--text-dark);margin:0 0 1.25rem;}
-.hero-paragraph{font-size:clamp(1rem,2.6vw,1.15rem);color:var(--text-muted);max-width:32rem;margin:0 auto;}
-.scroll-cue{display:flex;flex-direction:column;align-items:center;gap:.4rem;margin:3rem auto 0;width:max-content;color:var(--text-muted);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;}
-.scroll-cue-line{width:1px;height:28px;background:linear-gradient(var(--gold),transparent);animation:float-y 2.4s ease-in-out infinite;}
+    @keyframes glass-shine {
+      0%, 25% { transform: translateX(-75%) rotate(8deg); opacity: 0; }
+      36% { opacity: .55; }
+      52%, 100% { transform: translateX(115%) rotate(8deg); opacity: 0; }
+    }
 
-@media (min-width:900px){
-  .hero-grid{grid-template-columns:minmax(280px,420px) 1fr;gap:4rem;}
-  .hero-text{text-align:left;}
-  .hero-paragraph{margin:0;}
-}
+    /* ================================================================
+       04. AMBIENT BACKGROUNDS
+       ================================================================ */
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+      filter: blur(2px);
+      opacity: .72;
+      animation: orb-float 12s ease-in-out infinite;
+    }
+    .orb--rose { background: radial-gradient(circle, rgba(216, 155, 170, .45), rgba(216, 155, 170, 0) 70%); }
+    .orb--gold { background: radial-gradient(circle, rgba(240, 213, 156, .42), rgba(240, 213, 156, 0) 70%); }
+    .orb--plum { background: radial-gradient(circle, rgba(108, 40, 67, .28), rgba(108, 40, 67, 0) 70%); }
+    @keyframes orb-float {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+      50% { transform: translate3d(0, -18px, 0) scale(1.05); }
+    }
 
-/* ==================================================================
-   8. LETTER SECTION
-   ================================================================== */
-.letter-section{background:var(--cream);}
-.letter-card{background:var(--cream-soft);border:1px solid rgba(198,161,91,.25);border-radius:var(--radius-lg);padding:clamp(1.75rem,5vw,3rem);box-shadow:var(--shadow-soft);max-width:44rem;margin:0 auto;opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease-soft),transform .8s var(--ease-soft);}
-.letter-card.is-visible{opacity:1;transform:none;}
-.letter-card p{font-size:clamp(1rem,2.4vw,1.12rem);margin:0 0 1.15rem;color:var(--text-dark);}
-.letter-card p:last-of-type{margin-bottom:0;}
-.letter-card .letter-opening{font-family:var(--font-heading);font-weight:500;font-style:italic;font-size:clamp(1.15rem,3vw,1.4rem);color:var(--burgundy);}
-.letter-card .letter-signature{font-family:var(--font-script);font-size:1.7rem;color:var(--rose-deep);margin-top:1.5rem;}
-.quote-block{max-width:36rem;margin:3rem auto 0;text-align:center;position:relative;padding:0 2.5rem;opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease-soft),transform .8s var(--ease-soft);}
-.quote-block.is-visible{opacity:1;transform:none;}
-.quote-block p{font-family:var(--font-heading);font-weight:500;font-style:italic;font-size:clamp(1.15rem,3vw,1.45rem);color:var(--burgundy);line-height:1.5;}
-.quote-block::before,.quote-block::after{font-family:var(--font-heading);font-size:3.5rem;color:var(--gold);opacity:.5;position:absolute;line-height:1;}
-.quote-block::before{content:'\201C';top:-.5rem;left:0;}
-.quote-block::after{content:'\201D';bottom:-1.8rem;right:0;}
+    /* ================================================================
+       05. WELCOME OVERLAY
+       ================================================================ */
+    .welcome {
+      position: fixed;
+      inset: 0;
+      z-index: 5000;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      padding: max(1.1rem, env(safe-area-inset-top)) max(1.1rem, env(safe-area-inset-right)) max(1.1rem, env(safe-area-inset-bottom)) max(1.1rem, env(safe-area-inset-left));
+      background:
+        radial-gradient(circle at 16% 12%, rgba(212, 173, 104, .18), transparent 30%),
+        radial-gradient(circle at 82% 75%, rgba(185, 109, 135, .22), transparent 32%),
+        linear-gradient(135deg, #120710, #431326 46%, #230b1a);
+      background-size: 150% 150%;
+      animation: welcome-shift 15s ease-in-out infinite;
+      transition: opacity 1.15s var(--ease), visibility 1.15s var(--ease), transform 1.15s var(--ease);
+    }
+    .welcome.is-hidden { opacity: 0; visibility: hidden; pointer-events: none; transform: scale(1.025); }
+    .welcome__ambient { position: absolute; inset: 0; pointer-events: none; }
+    .welcome__card {
+      width: min(620px, 100%);
+      padding: clamp(2rem, 6vw, 4rem) clamp(1.3rem, 5vw, 3.4rem);
+      text-align: center;
+      border-radius: 38px;
+      border: 1px solid rgba(255, 255, 255, .16);
+      background: linear-gradient(145deg, rgba(255, 255, 255, .10), rgba(255, 255, 255, .045));
+      box-shadow: 0 42px 120px -42px rgba(0, 0, 0, .86), inset 0 1px 0 rgba(255, 255, 255, .12);
+      backdrop-filter: blur(28px) saturate(135%);
+      -webkit-backdrop-filter: blur(28px) saturate(135%);
+    }
+    .welcome__mini {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      margin-bottom: .9rem;
+      color: var(--gold-soft);
+      font-size: .74rem;
+      font-weight: 700;
+      letter-spacing: .17em;
+      text-transform: uppercase;
+    }
+    .welcome__title {
+      color: var(--gold-soft);
+      font-family: var(--font-script);
+      font-size: clamp(3.4rem, 15vw, 6.5rem);
+      font-weight: 400;
+      line-height: .95;
+      text-shadow: 0 0 42px rgba(212, 173, 104, .23);
+    }
+    .welcome__subtitle {
+      margin-top: 1rem;
+      color: var(--light);
+      font-family: var(--font-display);
+      font-size: clamp(1.3rem, 4.5vw, 2rem);
+      font-style: italic;
+      line-height: 1.2;
+    }
+    .welcome__line {
+      min-height: 3.1em;
+      max-width: 480px;
+      margin: 1rem auto 1.8rem;
+      color: var(--light-muted);
+      font-size: clamp(.92rem, 2.8vw, 1.03rem);
+    }
+    .welcome__line.is-typing::after {
+      content: "";
+      display: inline-block;
+      width: 1px;
+      height: 1em;
+      margin-left: 3px;
+      vertical-align: -2px;
+      background: currentColor;
+      animation: caret 1s steps(1) infinite;
+    }
+    .welcome__button { animation: welcome-pulse 2.8s ease-in-out infinite; }
 
-/* ==================================================================
-   9. ADORE CARDS
-   ================================================================== */
-.adore-section{background:linear-gradient(180deg,var(--cream) 0%,var(--cream-soft) 100%);}
-.adore-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem;}
-.adore-card{background:var(--cream);border:1px solid rgba(198,161,91,.25);border-radius:var(--radius-md);padding:2rem 1.5rem;box-shadow:var(--shadow-soft);opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease-soft),transform .5s var(--ease-soft),box-shadow .4s var(--ease-soft);}
-.adore-grid.is-visible .adore-card{opacity:1;transform:none;}
-.adore-grid.is-visible .adore-card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -20px rgba(70,16,31,.4);}
-.adore-card:nth-child(1){transition-delay:.05s}.adore-card:nth-child(2){transition-delay:.11s}.adore-card:nth-child(3){transition-delay:.17s}.adore-card:nth-child(4){transition-delay:.23s}.adore-card:nth-child(5){transition-delay:.29s}.adore-card:nth-child(6){transition-delay:.35s}.adore-card:nth-child(7){transition-delay:.41s}.adore-card:nth-child(8){transition-delay:.47s}
-.adore-icon{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:rgba(198,161,91,.14);color:var(--gold);margin-bottom:1rem;}
-.adore-icon svg{width:22px;height:22px;}
-.adore-card h3{font-family:var(--font-heading);font-weight:600;font-size:1.15rem;margin:0 0 .5rem;color:var(--text-dark);}
-.adore-card p{margin:0;color:var(--text-muted);font-size:.98rem;line-height:1.55;}
+    .petal {
+      position: absolute;
+      top: -8%;
+      width: 11px;
+      height: 15px;
+      border-radius: 70% 30% 70% 30%;
+      background: linear-gradient(150deg, rgba(238, 199, 199, .95), rgba(185, 109, 135, .68));
+      opacity: 0;
+      animation: petal-fall linear infinite;
+    }
+    .spark {
+      position: absolute;
+      width: 3px;
+      height: 3px;
+      border-radius: 50%;
+      background: var(--gold-soft);
+      box-shadow: 0 0 9px 2px rgba(240, 213, 156, .6);
+      animation: twinkle 3s ease-in-out infinite;
+    }
+    .welcome .orb:nth-of-type(1) { width: 300px; height: 300px; left: -100px; top: -70px; }
+    .welcome .orb:nth-of-type(2) { width: 250px; height: 250px; right: -70px; bottom: -40px; animation-delay: -3s; }
+    .petal:nth-child(3) { left: 8%; animation-duration: 15s; animation-delay: -4s; }
+    .petal:nth-child(4) { left: 22%; animation-duration: 18s; animation-delay: -10s; }
+    .petal:nth-child(5) { left: 38%; animation-duration: 14s; animation-delay: -2s; }
+    .petal:nth-child(6) { left: 55%; animation-duration: 20s; animation-delay: -14s; }
+    .petal:nth-child(7) { left: 72%; animation-duration: 16s; animation-delay: -7s; }
+    .petal:nth-child(8) { left: 90%; animation-duration: 19s; animation-delay: -12s; }
+    .spark:nth-child(9) { top: 15%; left: 18%; animation-delay: -.5s; }
+    .spark:nth-child(10) { top: 22%; right: 17%; animation-delay: -1.4s; }
+    .spark:nth-child(11) { bottom: 18%; left: 13%; animation-delay: -2.1s; }
+    .spark:nth-child(12) { bottom: 15%; right: 22%; animation-delay: -.9s; }
 
-/* ==================================================================
-   10. MEMORIES TIMELINE
-   ================================================================== */
-.memories-section{background:var(--cream-soft);}
-.timeline{position:relative;list-style:none;padding:0;margin:0 auto;max-width:720px;}
-.timeline::before{content:'';position:absolute;top:0;bottom:0;left:10px;width:2px;background:linear-gradient(var(--gold-light),var(--rose-deep));opacity:.5;}
-.timeline-item{position:relative;padding:0 0 2.25rem 2.25rem;opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease-soft),transform .6s var(--ease-soft);}
-.timeline.is-visible .timeline-item{opacity:1;transform:none;}
-.timeline-item:last-child{padding-bottom:0;}
-.timeline-item:nth-child(1){transition-delay:.05s}.timeline-item:nth-child(2){transition-delay:.11s}.timeline-item:nth-child(3){transition-delay:.17s}.timeline-item:nth-child(4){transition-delay:.23s}.timeline-item:nth-child(5){transition-delay:.29s}.timeline-item:nth-child(6){transition-delay:.35s}.timeline-item:nth-child(7){transition-delay:.41s}.timeline-item:nth-child(8){transition-delay:.47s}
-.timeline-dot{position:absolute;left:3px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px var(--cream-soft),0 0 12px rgba(198,161,91,.5);}
-.timeline-item p{background:var(--cream);border:1px solid rgba(198,161,91,.25);border-radius:var(--radius-md);padding:1rem 1.25rem;box-shadow:var(--shadow-soft);font-family:var(--font-heading);font-style:italic;font-size:clamp(1rem,2.2vw,1.12rem);color:var(--text-dark);}
-@media (min-width:900px){
-  .timeline{max-width:880px;}
-  .timeline::before{left:50%;transform:translateX(-50%);}
-  .timeline-item{width:50%;padding:0 3rem 3rem 0;}
-  .timeline-item:nth-child(even){margin-left:50%;padding:0 0 3rem 3rem;}
-  .timeline-dot{left:auto;right:-8px;}
-  .timeline-item:nth-child(even) .timeline-dot{left:-8px;right:auto;}
-}
+    @keyframes welcome-shift { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+    @keyframes petal-fall {
+      0% { transform: translate3d(0, -10vh, 0) rotate(0deg); opacity: 0; }
+      10% { opacity: .75; }
+      100% { transform: translate3d(45px, 112vh, 0) rotate(260deg); opacity: 0; }
+    }
+    @keyframes twinkle { 0%, 100% { opacity: .15; transform: scale(.75); } 50% { opacity: 1; transform: scale(1.35); } }
+    @keyframes caret { 0%, 48% { opacity: 1; } 49%, 100% { opacity: 0; } }
+    @keyframes welcome-pulse {
+      0%, 100% { box-shadow: 0 16px 38px -16px rgba(133, 82, 20, .55), 0 0 0 0 rgba(240, 213, 156, .32); }
+      50% { box-shadow: 0 20px 45px -16px rgba(133, 82, 20, .62), 0 0 0 15px rgba(240, 213, 156, 0); }
+    }
 
-/* ==================================================================
-   11. FEELINGS INTERACTIVE
-   ================================================================== */
-@keyframes sparkle-out{0%{transform:translate(0,0) scale(0);opacity:1;}100%{transform:translate(var(--tx),var(--ty)) scale(1);opacity:0;}}
-@keyframes burst-out{0%{transform:translate(0,0) scale(0) rotate(0deg);opacity:1;}100%{transform:translate(var(--tx),var(--ty)) scale(1) rotate(180deg);opacity:0;}}
-.feelings-section{background:linear-gradient(180deg,var(--cream-soft) 0%,var(--champagne) 100%);text-align:center;}
-.feeling-card{
-  position:relative;overflow:visible;max-width:36rem;margin:0 auto 2rem;padding:clamp(2rem,5vw,3rem);
-  border-radius:var(--radius-lg);background:var(--glass-strong);border:1px solid var(--glass-border);
-  backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);
-  box-shadow:var(--shadow-soft);opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease-soft),transform .8s var(--ease-soft);
-}
-.feeling-card.is-visible{opacity:1;transform:none;}
-.feeling-text{font-family:var(--font-heading);font-style:italic;font-weight:500;font-size:clamp(1.1rem,2.8vw,1.35rem);color:var(--burgundy);line-height:1.5;transition:opacity .3s ease,transform .3s ease;}
-.feeling-card.is-fading .feeling-text{opacity:0;transform:translateY(-8px);}
-.feeling-progress{margin-top:1.25rem;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--rose-deep);font-weight:700;}
-.sparkle,.burst{position:absolute;left:50%;top:50%;width:6px;height:6px;background:var(--gold);border-radius:50%;pointer-events:none;animation:sparkle-out .9s ease-out forwards;}
-.burst{width:8px;height:8px;background:var(--rose-deep);animation-name:burst-out;animation-duration:1.1s;animation-timing-function:ease-out;animation-fill-mode:forwards;}
-.burst:nth-of-type(3n){background:var(--gold);}
-.burst:nth-of-type(3n+1){background:var(--rose);border-radius:2px;}
+    /* ================================================================
+       06. FIXED CONTROLS
+       ================================================================ */
+    .scroll-progress {
+      position: fixed;
+      inset: 0 auto auto 0;
+      z-index: 4500;
+      width: 100%;
+      height: 3px;
+      pointer-events: none;
+      background: rgba(255, 255, 255, .08);
+    }
+    .scroll-progress span {
+      display: block;
+      width: 0;
+      height: 100%;
+      background: linear-gradient(90deg, var(--rose-deep), var(--gold-soft), var(--teal-reflection));
+      box-shadow: 0 0 12px rgba(240, 213, 156, .5);
+    }
+    .floating-control {
+      position: fixed;
+      z-index: 4000;
+      bottom: max(1rem, env(safe-area-inset-bottom));
+      border: 1px solid rgba(255, 255, 255, .56);
+      background: rgba(255, 250, 244, .67);
+      color: var(--wine-deep);
+      box-shadow: 0 18px 48px -24px rgba(67, 19, 38, .6), inset 0 1px 0 rgba(255, 255, 255, .88);
+      backdrop-filter: blur(20px) saturate(145%);
+      -webkit-backdrop-filter: blur(20px) saturate(145%);
+      transition: opacity .45s var(--ease), transform .45s var(--ease), filter .3s ease;
+    }
+    .floating-control:hover { filter: brightness(1.025); }
+    .music-control {
+      right: max(1rem, env(safe-area-inset-right));
+      display: inline-flex;
+      align-items: center;
+      gap: .58rem;
+      min-height: 46px;
+      padding: .68rem 1rem;
+      border-radius: 999px;
+      cursor: pointer;
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      font-size: .84rem;
+      font-weight: 700;
+    }
+    .music-control.is-visible { opacity: 1; transform: none; pointer-events: auto; }
+    .music-control svg { width: 18px; height: 18px; }
+    .music-control .pause { display: none; }
+    .music-control.is-playing .play { display: none; }
+    .music-control.is-playing .pause { display: block; }
+    .back-to-top {
+      left: max(1rem, env(safe-area-inset-left));
+      display: grid;
+      place-items: center;
+      width: 46px;
+      height: 46px;
+      padding: 0;
+      border-radius: 50%;
+      cursor: pointer;
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+    }
+    .back-to-top.is-visible { opacity: 1; transform: none; pointer-events: auto; }
+    .back-to-top svg { width: 19px; height: 19px; }
+    .cursor-glow {
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 4999;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      pointer-events: none;
+      background: radial-gradient(circle, rgba(240, 213, 156, .38), rgba(240, 213, 156, 0) 70%);
+      mix-blend-mode: multiply;
+    }
 
-/* ==================================================================
-   12. PROMISE SECTION
-   ================================================================== */
-.promise-section{background:radial-gradient(120% 100% at 50% 0%,var(--champagne) 0%,var(--cream-soft) 60%,var(--rose) 140%);}
-.promise-card{max-width:40rem;margin:0 auto 3rem;text-align:center;opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease-soft),transform .8s var(--ease-soft);}
-.promise-card.is-visible{opacity:1;transform:none;}
-.promise-card p{font-size:clamp(1rem,2.4vw,1.12rem);color:var(--text-dark);margin:0 0 1.1rem;}
-.promise-card .promise-emphasis{font-family:var(--font-heading);font-weight:500;font-style:italic;font-size:clamp(1.1rem,2.8vw,1.3rem);color:var(--burgundy);margin-bottom:0;}
-.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem;max-width:56rem;margin:0 auto;opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease-soft),transform .8s var(--ease-soft);}
-.pillars.is-visible{opacity:1;transform:none;}
-.pillar{background:var(--cream);border:1px solid rgba(198,161,91,.25);border-radius:var(--radius-md);padding:1.75rem 1.5rem;text-align:center;box-shadow:var(--shadow-soft);}
-.pillar h3{font-family:var(--font-heading);font-weight:600;font-size:1.2rem;color:var(--burgundy);margin:0 0 .5rem;}
-.pillar p{margin:0;color:var(--text-muted);font-size:.95rem;}
+    /* ================================================================
+       07. HERO
+       ================================================================ */
+    .hero {
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      padding-top: clamp(3rem, 8vw, 6rem);
+      background:
+        radial-gradient(circle at 12% 28%, rgba(238, 199, 199, .54), transparent 30%),
+        radial-gradient(circle at 88% 10%, rgba(240, 213, 156, .36), transparent 27%),
+        linear-gradient(160deg, var(--ivory), var(--cream) 58%, #f1ddd8);
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto -12% -20% 28%;
+      height: 52%;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(91, 152, 147, .14), transparent 68%);
+      filter: blur(12px);
+      pointer-events: none;
+    }
+    .hero__orb--one { width: 280px; height: 280px; left: -110px; top: 14%; }
+    .hero__orb--two { width: 360px; height: 360px; right: -160px; top: 8%; animation-delay: -5s; }
+    .hero__grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      align-items: center;
+      gap: clamp(2.2rem, 7vw, 5.2rem);
+    }
+    .hero__photo-wrap { perspective: 1200px; }
+    .hero__photo {
+      position: relative;
+      width: min(430px, 100%);
+      aspect-ratio: 4 / 5;
+      margin-inline: auto;
+      padding: 9px;
+      border-radius: 34px;
+      background: linear-gradient(145deg, rgba(255, 255, 255, .86), rgba(212, 173, 104, .5));
+      box-shadow: 0 40px 90px -34px rgba(67, 19, 38, .55), 0 0 0 1px rgba(212, 173, 104, .24);
+      transform-style: preserve-3d;
+      transition: transform .28s ease-out;
+    }
+    .hero__photo::before {
+      content: "";
+      position: absolute;
+      inset: -16px;
+      z-index: -1;
+      border-radius: 44px;
+      background: linear-gradient(135deg, rgba(216, 155, 170, .34), rgba(240, 213, 156, .25), rgba(91, 152, 147, .18));
+      filter: blur(24px);
+    }
+    .hero__photo-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      border-radius: 27px;
+    }
+    .hero__photo-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 25%;
+    }
+    .hero__photo-badge {
+      position: absolute;
+      left: 50%;
+      bottom: -15px;
+      transform: translateX(-50%);
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      width: max-content;
+      max-width: calc(100% - 2rem);
+      padding: .62rem 1rem;
+      border: 1px solid rgba(255, 255, 255, .68);
+      border-radius: 999px;
+      color: var(--wine-deep);
+      background: rgba(255, 250, 244, .78);
+      box-shadow: 0 16px 34px -20px rgba(67, 19, 38, .5);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      font-size: .78rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .hero__copy { text-align: center; }
+    .hero__kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      margin-bottom: 1rem;
+      color: var(--rose-deep);
+      font-size: .74rem;
+      font-weight: 700;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+    .hero__title {
+      max-width: 710px;
+      color: var(--ink);
+      font-family: var(--font-display);
+      font-size: clamp(2.55rem, 8.8vw, 5.65rem);
+      font-weight: 600;
+      line-height: .96;
+      letter-spacing: -.035em;
+    }
+    .hero__title .script { display: block; margin-bottom: .08em; font-size: .88em; }
+    .hero__text {
+      max-width: 630px;
+      margin: 1.35rem auto 0;
+      color: var(--muted);
+      font-size: clamp(1rem, 2.3vw, 1.15rem);
+    }
+    .hero__note {
+      display: inline-flex;
+      align-items: center;
+      gap: .55rem;
+      margin-top: 1.4rem;
+      color: var(--wine);
+      font-size: .84rem;
+      font-weight: 700;
+    }
+    .hero__note span {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 0 6px rgba(212, 173, 104, .14);
+    }
+    .hero__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .8rem; margin-top: 1.8rem; }
+    .scroll-cue {
+      position: absolute;
+      left: 50%;
+      bottom: max(1.4rem, env(safe-area-inset-bottom));
+      z-index: 3;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      gap: .35rem;
+      color: var(--muted);
+      font-size: .69rem;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-decoration: none;
+      text-transform: uppercase;
+      transform: translateX(-50%);
+    }
+    .scroll-cue::before {
+      content: "";
+      width: 1px;
+      height: 30px;
+      background: linear-gradient(var(--gold), transparent);
+      animation: cue-float 2.4s ease-in-out infinite;
+    }
+    @keyframes cue-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(8px); } }
 
-/* ==================================================================
-   13. DUA SECTION
-   ================================================================== */
-.dua-section{background:linear-gradient(160deg,var(--night),var(--burgundy-deep) 60%,var(--plum));position:relative;overflow:hidden;}
-.dua-section::before{content:'';position:absolute;inset:0;opacity:.5;background-image:repeating-linear-gradient(45deg,rgba(198,161,91,.05) 0 2px,transparent 2px 26px),repeating-linear-gradient(-45deg,rgba(198,161,91,.05) 0 2px,transparent 2px 26px);}
-.dua-card{
-  position:relative;z-index:1;max-width:640px;margin:0 auto;padding:3.75rem 2rem 3rem;text-align:center;color:var(--text-light);
-  background:var(--glass-dark);border:1px solid var(--glass-dark-border);
-  backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);
-  border-radius:50% 50% var(--radius-lg) var(--radius-lg)/90px 90px var(--radius-lg) var(--radius-lg);
-  opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease-soft),transform .8s var(--ease-soft);
-}
-.dua-card.is-visible{opacity:1;transform:none;}
-.dua-motif{color:var(--gold-light);margin-bottom:1rem;}
-.dua-card p{color:var(--text-light-muted);font-size:clamp(1rem,2.4vw,1.1rem);margin:0 0 1.1rem;}
-.dua-card .dua-ameen{font-family:var(--font-heading);font-weight:600;font-size:1.3rem;color:var(--gold-light);margin-bottom:0;}
+    /* ================================================================
+       08. APOLOGY LETTER
+       ================================================================ */
+    .apology {
+      overflow: hidden;
+      background: linear-gradient(180deg, var(--ivory), var(--cream));
+    }
+    .apology__orb { width: 390px; height: 390px; right: -180px; top: 10%; }
+    .apology__letter {
+      max-width: 850px;
+      margin: 2.2rem auto 0;
+      padding: clamp(1.5rem, 5vw, 3.6rem);
+    }
+    .apology__letter::after {
+      content: "S";
+      position: absolute;
+      right: clamp(1rem, 4vw, 2.6rem);
+      top: clamp(1rem, 4vw, 2.3rem);
+      z-index: -1;
+      color: rgba(185, 109, 135, .08);
+      font-family: var(--font-script);
+      font-size: clamp(7rem, 18vw, 12rem);
+      line-height: 1;
+    }
+    .apology__opening {
+      color: var(--wine);
+      font-family: var(--font-display);
+      font-size: clamp(1.45rem, 4vw, 2rem);
+      font-style: italic;
+      font-weight: 600;
+    }
+    .apology__letter p:not(.apology__opening):not(.apology__signature) {
+      margin-top: 1.25rem;
+      color: var(--ink);
+      font-size: clamp(1rem, 2.1vw, 1.11rem);
+    }
+    .apology__signature {
+      margin-top: 1.7rem;
+      color: var(--rose-deep);
+      font-family: var(--font-script);
+      font-size: clamp(2rem, 7vw, 3rem);
+    }
+    .apology__quote {
+      max-width: 760px;
+      margin: 2rem auto 0;
+      padding: 1.3rem 1rem;
+      text-align: center;
+      color: var(--wine);
+      font-family: var(--font-display);
+      font-size: clamp(1.35rem, 4vw, 2.15rem);
+      font-style: italic;
+      line-height: 1.3;
+    }
 
-/* ==================================================================
-   14. FINAL SURPRISE / ENVELOPE
-   ================================================================== */
-.final-section{background:var(--cream);}
-.final-wrap{position:relative;max-width:34rem;margin:0 auto;text-align:center;opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease-soft),transform .8s var(--ease-soft);}
-.final-wrap.is-visible{opacity:1;transform:none;}
-.envelope-btn{background:none;border:none;cursor:pointer;display:inline-flex;flex-direction:column;align-items:center;gap:1.1rem;padding:.5rem;}
-.envelope{position:relative;width:min(280px,80vw);aspect-ratio:3/2;perspective:800px;transition:transform .4s var(--ease-soft);}
-.envelope-btn:hover .envelope{transform:scale(1.02);}
-.envelope-back{position:absolute;inset:0;background:linear-gradient(160deg,var(--champagne),var(--cream));border-radius:10px;box-shadow:var(--shadow-soft);}
-.envelope-flap{position:absolute;top:0;left:0;width:100%;height:100%;background:linear-gradient(160deg,var(--rose),var(--rose-deep));clip-path:polygon(0 0,100% 0,50% 62%);border-radius:10px 10px 0 0;transform-origin:top center;backface-visibility:hidden;transition:transform 1s var(--ease-soft);transform:rotateX(0deg);}
-.envelope-btn.is-open .envelope-flap{transform:rotateX(180deg);}
-.envelope-seal{position:absolute;top:50%;left:50%;width:52px;height:52px;border-radius:50%;transform:translate(-50%,-50%);background:radial-gradient(circle at 35% 30%,var(--gold-light),var(--gold) 70%);color:var(--burgundy-deep);font-family:var(--font-script);font-size:1.3rem;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.25);z-index:2;transition:opacity .3s ease;}
-.envelope-btn.is-open .envelope-seal{opacity:0;}
-.envelope-caption{font-weight:700;color:var(--burgundy);font-size:.95rem;letter-spacing:.03em;}
-.final-message{margin-top:2rem;text-align:left;background:var(--cream-soft);border:1px solid rgba(198,161,91,.25);border-radius:var(--radius-lg);padding:clamp(1.75rem,5vw,2.5rem);box-shadow:var(--shadow-soft);opacity:0;transform:translateY(16px);transition:opacity .6s var(--ease-soft),transform .6s var(--ease-soft);}
-.final-message.is-visible{opacity:1;transform:none;}
-.final-message p{margin:0 0 1rem;font-size:clamp(1rem,2.4vw,1.1rem);color:var(--text-dark);}
-.final-message p:last-child{margin-bottom:0;}
-.final-message .final-message__emphasis{font-family:var(--font-heading);font-weight:500;font-style:italic;font-size:clamp(1.1rem,2.8vw,1.3rem);color:var(--burgundy);}
-.final-message .final-message__signature{font-family:var(--font-script);font-size:1.7rem;color:var(--rose-deep);}
+    /* ================================================================
+       09. SORRY PHOTO SECTION
+       ================================================================ */
+    .sorry-photo {
+      overflow: hidden;
+      color: var(--light);
+      background:
+        radial-gradient(circle at 18% 15%, rgba(216, 155, 170, .24), transparent 30%),
+        radial-gradient(circle at 84% 78%, rgba(91, 152, 147, .18), transparent 30%),
+        linear-gradient(145deg, var(--night), var(--wine-deep) 56%, #25101f);
+    }
+    .sorry-photo__grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      align-items: center;
+      gap: clamp(2.2rem, 7vw, 5.2rem);
+    }
+    .sorry-photo__copy { text-align: center; }
+    .sorry-photo__copy .heading { max-width: 680px; margin-inline: auto; }
+    .sorry-photo__copy p {
+      max-width: 640px;
+      margin: 1.2rem auto 0;
+      color: var(--light-muted);
+      font-size: clamp(1rem, 2.2vw, 1.14rem);
+    }
+    .sorry-photo__honesty {
+      display: inline-flex;
+      align-items: center;
+      gap: .6rem;
+      margin-top: 1.3rem;
+      padding: .62rem 1rem;
+      border: 1px solid rgba(255, 255, 255, .13);
+      border-radius: 999px;
+      color: var(--gold-soft);
+      background: rgba(255, 255, 255, .055);
+      font-size: .78rem;
+      font-weight: 700;
+      letter-spacing: .04em;
+    }
+    .sorry-photo__frame {
+      width: min(540px, 100%);
+      margin-inline: auto;
+      padding: 10px;
+      border-radius: 36px;
+      background: linear-gradient(145deg, rgba(255, 255, 255, .18), rgba(240, 213, 156, .12));
+      box-shadow: 0 50px 110px -35px rgba(0, 0, 0, .88), 0 0 80px rgba(216, 155, 170, .12), inset 0 1px 0 rgba(255, 255, 255, .18);
+    }
+    .sorry-photo__frame-inner {
+      position: relative;
+      overflow: hidden;
+      border-radius: 28px;
+      background: #210d19;
+    }
+    .sorry-photo__frame-inner img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center center;
+      transition: transform 1s var(--ease);
+    }
+    .sorry-photo__frame:hover img { transform: scale(1.025); }
+    .sorry-photo__frame-inner::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(180deg, transparent 55%, rgba(14, 4, 11, .48));
+    }
+    .sorry-photo__ribbon {
+      position: absolute;
+      top: 1rem;
+      left: 1rem;
+      z-index: 2;
+      display: inline-flex;
+      align-items: center;
+      gap: .45rem;
+      padding: .58rem .9rem;
+      border: 1px solid rgba(255, 255, 255, .58);
+      border-radius: 999px;
+      color: var(--wine-deep);
+      background: rgba(255, 250, 244, .78);
+      box-shadow: 0 12px 28px -16px rgba(0, 0, 0, .55);
+      backdrop-filter: blur(15px);
+      -webkit-backdrop-filter: blur(15px);
+      font-size: .74rem;
+      font-weight: 700;
+    }
+    .sorry-photo__caption {
+      position: absolute;
+      right: 1rem;
+      bottom: 1rem;
+      left: 1rem;
+      z-index: 2;
+      padding: .95rem 1rem;
+      border: 1px solid rgba(255, 255, 255, .16);
+      border-radius: 18px;
+      color: var(--light);
+      background: rgba(23, 7, 17, .42);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .1);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      font-family: var(--font-display);
+      font-size: clamp(1rem, 2.5vw, 1.25rem);
+      font-style: italic;
+      line-height: 1.25;
+    }
 
-/* ==================================================================
-   15. FOOTER
-   ================================================================== */
-@keyframes heart-pulse{0%,100%{transform:scale(1);}50%{transform:scale(1.15);}}
-.site-footer{background:linear-gradient(160deg,var(--burgundy-deep),var(--night));color:var(--text-light);text-align:center;padding:clamp(3rem,8vw,4.5rem) 0;}
-.footer-inner{opacity:0;transform:translateY(20px);transition:opacity .8s var(--ease-soft),transform .8s var(--ease-soft);}
-.footer-inner.is-visible{opacity:1;transform:none;}
-.footer-heart{background:none;border:1px solid transparent;cursor:pointer;color:var(--gold-light);padding:.5rem;border-radius:50%;margin-bottom:1rem;transition:transform .3s var(--ease-soft);}
-.footer-heart:active{transform:scale(.9);}
-.footer-heart svg{width:26px;height:26px;display:block;animation:heart-pulse 2.4s ease-in-out infinite;}
-.footer-line{font-family:var(--font-heading);font-style:italic;font-size:clamp(1rem,2.6vw,1.2rem);margin:0 0 .5rem;}
-.footer-subline{font-size:.9rem;color:var(--text-light-muted);margin:0;}
-.footer-easter-egg{opacity:0;max-height:0;overflow:hidden;transition:opacity .6s ease,max-height .6s ease;font-size:.9rem;color:var(--gold-light);font-style:italic;}
-.footer-easter-egg.is-visible{opacity:1;max-height:200px;margin-top:1.25rem;}
+    /* ================================================================
+       10. NOT TRYING TO WIN
+       ================================================================ */
+    .not-winning {
+      overflow: hidden;
+      background: linear-gradient(180deg, #f4e3df, var(--ivory));
+    }
+    .not-winning__panel {
+      max-width: 900px;
+      margin-inline: auto;
+      padding: clamp(2rem, 6vw, 4.2rem);
+      text-align: center;
+    }
+    .not-winning__line {
+      color: var(--ink);
+      font-family: var(--font-display);
+      font-size: clamp(1.55rem, 5vw, 3rem);
+      font-weight: 600;
+      line-height: 1.15;
+    }
+    .not-winning__line + .not-winning__line { margin-top: .25rem; }
+    .not-winning__line strong {
+      position: relative;
+      color: var(--wine);
+      font-weight: 600;
+    }
+    .not-winning__line strong::after {
+      content: "";
+      position: absolute;
+      right: 0;
+      bottom: .05em;
+      left: 0;
+      z-index: -1;
+      height: .3em;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(240, 213, 156, .7), rgba(216, 155, 170, .45));
+      transform-origin: left;
+      transform: scaleX(0);
+      transition: transform 1.2s var(--ease) .3s;
+    }
+    .not-winning__panel.is-visible .not-winning__line strong::after { transform: scaleX(1); }
 
-/* ==================================================================
-   16. RESPONSIVE TWEAKS
-   ================================================================== */
-@media (min-width:640px){
-  .adore-card{padding:2.25rem 1.75rem;}
-}
+    /* ================================================================
+       11. VALIDATION CARDS / LESSONS
+       ================================================================ */
+    .validation { background: var(--ivory); }
+    .validation__grid,
+    .lessons__grid,
+    .adore__grid,
+    .promise__grid,
+    .future__grid {
+      display: grid;
+      gap: 1rem;
+      margin-top: 2.2rem;
+    }
+    .value-card {
+      padding: 1.55rem;
+      transition: transform .4s var(--ease), box-shadow .4s var(--ease);
+    }
+    .value-card:hover { transform: translateY(-6px); box-shadow: 0 34px 72px -32px rgba(67, 19, 38, .52); }
+    .value-card__icon {
+      display: grid;
+      place-items: center;
+      width: 48px;
+      height: 48px;
+      margin-bottom: 1rem;
+      border-radius: 50%;
+      color: var(--wine);
+      background: linear-gradient(145deg, rgba(240, 213, 156, .5), rgba(216, 155, 170, .28));
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .82);
+    }
+    .value-card__icon svg { width: 22px; height: 22px; }
+    .value-card h3 {
+      color: var(--wine);
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      font-weight: 600;
+      line-height: 1.1;
+    }
+    .value-card p { margin-top: .65rem; color: var(--muted); font-size: .95rem; }
 
-/* ==================================================================
-   17. REDUCED MOTION
-   ================================================================== */
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{
-    animation-duration:.001ms!important;
-    animation-iteration-count:1!important;
-    transition-duration:.001ms!important;
-    scroll-behavior:auto!important;
-  }
-  html{scroll-behavior:auto;}
-  .ambient{display:none;}
-  [data-reveal],.hero-image-wrap,.hero-text,.letter-card,.quote-block,.adore-card,.timeline-item,.feeling-card,.promise-card,.pillars,.dua-card,.final-wrap,.final-message,.footer-inner{opacity:1!important;transform:none!important;}
-  .hero-image-wrap,.hero-image-frame,.scroll-cue-line,.welcome-btn,.footer-heart svg{animation:none!important;}
-}
-</style>
+    .lessons {
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 12% 80%, rgba(216, 155, 170, .25), transparent 28%),
+        linear-gradient(180deg, var(--cream), #f1ded9);
+    }
+    .lesson-card {
+      position: relative;
+      min-height: 230px;
+      padding: 1.65rem;
+    }
+    .lesson-card__number {
+      display: block;
+      color: rgba(108, 40, 67, .18);
+      font-family: var(--font-display);
+      font-size: 4.3rem;
+      font-weight: 700;
+      line-height: .8;
+    }
+    .lesson-card h3 {
+      margin-top: .8rem;
+      color: var(--wine);
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      font-weight: 600;
+      line-height: 1.1;
+    }
+    .lesson-card p { margin-top: .65rem; color: var(--muted); font-size: .95rem; }
+
+    /* ================================================================
+       12. ADORE CARDS
+       ================================================================ */
+    .adore {
+      overflow: hidden;
+      background: linear-gradient(180deg, var(--ivory), var(--cream));
+    }
+    .adore-card {
+      min-height: 225px;
+      padding: 1.55rem;
+      transition: transform .42s var(--ease), box-shadow .42s var(--ease), border-color .42s ease;
+    }
+    .adore-card:hover {
+      transform: translateY(-7px);
+      border-color: rgba(212, 173, 104, .5);
+      box-shadow: 0 34px 76px -34px rgba(67, 19, 38, .58);
+    }
+    .adore-card__icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 46px;
+      height: 46px;
+      margin-bottom: .95rem;
+      border-radius: 16px;
+      color: var(--wine);
+      background: rgba(255, 255, 255, .52);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .86), 0 14px 28px -20px rgba(67, 19, 38, .5);
+    }
+    .adore-card__icon svg { width: 22px; height: 22px; }
+    .adore-card h3 {
+      color: var(--wine);
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      font-weight: 600;
+      line-height: 1.1;
+    }
+    .adore-card p { margin-top: .65rem; color: var(--muted); font-size: .94rem; }
+
+    /* ================================================================
+       13. MEMORIES TIMELINE
+       ================================================================ */
+    .memories {
+      overflow: hidden;
+      color: var(--light);
+      background:
+        radial-gradient(circle at 20% 5%, rgba(212, 173, 104, .16), transparent 30%),
+        linear-gradient(145deg, var(--night), var(--wine-deep) 58%, #25101f);
+    }
+    .timeline {
+      position: relative;
+      max-width: 880px;
+      margin: 3rem auto 0;
+      padding: 0;
+      list-style: none;
+    }
+    .timeline::before {
+      content: "";
+      position: absolute;
+      top: 4px;
+      bottom: 4px;
+      left: 12px;
+      width: 2px;
+      background: linear-gradient(var(--gold-soft), var(--rose-deep), rgba(91, 152, 147, .75));
+      box-shadow: 0 0 18px rgba(212, 173, 104, .25);
+    }
+    .timeline__item {
+      position: relative;
+      padding: 0 0 1.45rem 2.7rem;
+    }
+    .timeline__item:last-child { padding-bottom: 0; }
+    .timeline__dot {
+      position: absolute;
+      top: .95rem;
+      left: 4px;
+      width: 18px;
+      height: 18px;
+      border: 4px solid var(--wine-deep);
+      border-radius: 50%;
+      background: var(--gold-soft);
+      box-shadow: 0 0 0 4px rgba(240, 213, 156, .1), 0 0 16px rgba(240, 213, 156, .4);
+    }
+    .timeline__card {
+      padding: 1.15rem 1.25rem;
+      border: 1px solid rgba(255, 255, 255, .13);
+      border-radius: 20px;
+      color: var(--light);
+      background: rgba(255, 255, 255, .055);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08), 0 18px 44px -28px rgba(0, 0, 0, .75);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      font-family: var(--font-display);
+      font-size: clamp(1.05rem, 2.4vw, 1.25rem);
+      font-style: italic;
+      line-height: 1.4;
+    }
+
+    /* ================================================================
+       14. THINGS I MISS / FEELINGS
+       ================================================================ */
+    .miss {
+      overflow: hidden;
+      background: linear-gradient(180deg, #f2dfda, var(--ivory));
+    }
+    .miss__stack {
+      position: relative;
+      max-width: 760px;
+      min-height: 330px;
+      margin: 2.6rem auto 0;
+    }
+    .miss__card {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      align-content: center;
+      min-height: 310px;
+      padding: clamp(1.8rem, 6vw, 4rem);
+      text-align: center;
+      opacity: 0;
+      transform: translateY(18px) scale(.97);
+      pointer-events: none;
+      transition: opacity .55s var(--ease), transform .55s var(--ease);
+    }
+    .miss__card.is-active { opacity: 1; transform: none; pointer-events: auto; }
+    .miss__quote {
+      color: var(--wine);
+      font-family: var(--font-display);
+      font-size: clamp(1.65rem, 5vw, 3rem);
+      font-style: italic;
+      font-weight: 600;
+      line-height: 1.15;
+    }
+    .miss__note { margin-top: 1rem; color: var(--muted); font-size: .9rem; }
+    .miss__controls { display: flex; justify-content: center; gap: .7rem; margin-top: 1rem; }
+    .round-btn {
+      display: grid;
+      place-items: center;
+      width: 46px;
+      height: 46px;
+      border: 1px solid rgba(108, 40, 67, .14);
+      border-radius: 50%;
+      color: var(--wine);
+      background: rgba(255, 250, 244, .68);
+      box-shadow: 0 14px 34px -22px rgba(67, 19, 38, .55), inset 0 1px 0 rgba(255, 255, 255, .8);
+      cursor: pointer;
+      transition: transform .3s var(--ease), background .3s ease;
+    }
+    .round-btn:hover { transform: translateY(-3px); background: var(--ivory); }
+    .round-btn svg { width: 19px; height: 19px; }
+
+    .feelings {
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 80% 20%, rgba(240, 213, 156, .34), transparent 27%),
+        linear-gradient(180deg, var(--ivory), var(--cream));
+    }
+    .feeling-box {
+      max-width: 760px;
+      margin: 2.3rem auto 0;
+      padding: clamp(2rem, 6vw, 4rem);
+      text-align: center;
+    }
+    .feeling-box__text {
+      color: var(--wine);
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 4.5vw, 2.65rem);
+      font-style: italic;
+      font-weight: 600;
+      line-height: 1.2;
+      transition: opacity .28s ease, transform .28s ease;
+    }
+    .feeling-box.is-changing .feeling-box__text { opacity: 0; transform: translateY(-8px); }
+    .feeling-box__progress {
+      margin-top: 1rem;
+      color: var(--rose-deep);
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    .feelings__action { margin-top: 1.2rem; text-align: center; }
+    .particle {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold);
+      pointer-events: none;
+      animation: particle-out .9s ease-out forwards;
+    }
+    .particle:nth-child(3n) { background: var(--rose-deep); }
+    .particle:nth-child(3n + 1) { border-radius: 2px; background: var(--teal-reflection); }
+    @keyframes particle-out {
+      0% { opacity: 1; transform: translate(0, 0) scale(0); }
+      100% { opacity: 0; transform: translate(var(--x), var(--y)) scale(1.2) rotate(180deg); }
+    }
+
+    /* ================================================================
+       15. PROMISE / FUTURE
+       ================================================================ */
+    .promise {
+      background: linear-gradient(180deg, var(--cream), #edd9d4);
+    }
+    .promise-card {
+      padding: 1.55rem;
+      min-height: 235px;
+    }
+    .promise-card__number {
+      color: rgba(185, 109, 135, .2);
+      font-family: var(--font-display);
+      font-size: 3.7rem;
+      font-weight: 700;
+      line-height: .8;
+    }
+    .promise-card h3 {
+      margin-top: .8rem;
+      color: var(--wine);
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 600;
+      line-height: 1.12;
+    }
+    .promise-card p { margin-top: .65rem; color: var(--muted); font-size: .94rem; }
+    .promise__truth {
+      max-width: 760px;
+      margin: 2.4rem auto 0;
+      color: var(--wine);
+      text-align: center;
+      font-family: var(--font-display);
+      font-size: clamp(1.35rem, 3.6vw, 2rem);
+      font-style: italic;
+      line-height: 1.35;
+    }
+
+    .future {
+      overflow: hidden;
+      background: var(--ivory);
+    }
+    .future__panel {
+      max-width: 980px;
+      margin: 2.2rem auto 0;
+      padding: clamp(1.5rem, 5vw, 3rem);
+    }
+    .future__grid { margin-top: 0; }
+    .future__item {
+      display: flex;
+      align-items: flex-start;
+      gap: .85rem;
+      padding: 1rem;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, .38);
+    }
+    .future__item span {
+      display: grid;
+      place-items: center;
+      flex: 0 0 auto;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      color: var(--wine);
+      background: rgba(240, 213, 156, .48);
+      font-weight: 700;
+    }
+    .future__item h3 {
+      color: var(--wine);
+      font-family: var(--font-display);
+      font-size: 1.28rem;
+      font-weight: 600;
+      line-height: 1.1;
+    }
+    .future__item p { margin-top: .3rem; color: var(--muted); font-size: .9rem; }
+    .future__closing {
+      margin-top: 1.6rem;
+      text-align: center;
+      color: var(--wine);
+      font-family: var(--font-display);
+      font-size: clamp(1.45rem, 4vw, 2.35rem);
+      font-style: italic;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    /* ================================================================
+       16. OPTIONAL VIDEO
+       ================================================================ */
+    .video-memory {
+      display: none;
+      overflow: hidden;
+      color: var(--light);
+      background: linear-gradient(145deg, var(--night), var(--wine-deep));
+    }
+    .video-memory.is-available { display: block; }
+    .video-memory__frame {
+      max-width: 880px;
+      margin: 2.2rem auto 0;
+      padding: 8px;
+      border-radius: 30px;
+    }
+    .video-memory video {
+      display: block;
+      width: 100%;
+      max-height: 75svh;
+      border-radius: 23px;
+      background: #090407;
+    }
+
+    /* ================================================================
+       17. DUA
+       ================================================================ */
+    .dua {
+      overflow: hidden;
+      color: var(--light);
+      background:
+        radial-gradient(circle at 50% -10%, rgba(212, 173, 104, .19), transparent 36%),
+        linear-gradient(160deg, #11070e, #3a1026 57%, #1c0a16);
+    }
+    .dua::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: .38;
+      background-image:
+        repeating-linear-gradient(45deg, rgba(240, 213, 156, .045) 0 1px, transparent 1px 30px),
+        repeating-linear-gradient(-45deg, rgba(240, 213, 156, .04) 0 1px, transparent 1px 30px);
+    }
+    .dua__card {
+      max-width: 780px;
+      margin-inline: auto;
+      padding: clamp(2rem, 6vw, 4.2rem);
+      text-align: center;
+    }
+    .dua__motif {
+      width: 62px;
+      height: 62px;
+      margin: 0 auto 1rem;
+      color: var(--gold-soft);
+      filter: drop-shadow(0 0 18px rgba(240, 213, 156, .22));
+    }
+    .dua__card p:not(.eyebrow) {
+      margin-top: 1.1rem;
+      color: var(--light-muted);
+      font-size: clamp(1rem, 2.2vw, 1.12rem);
+    }
+    .dua__ameen {
+      color: var(--gold-soft) !important;
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 4vw, 2.2rem) !important;
+      font-style: italic;
+      font-weight: 600;
+    }
+
+    /* ================================================================
+       18. FINAL ENVELOPE
+       ================================================================ */
+    .final {
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 20% 15%, rgba(238, 199, 199, .5), transparent 28%),
+        radial-gradient(circle at 82% 84%, rgba(240, 213, 156, .32), transparent 30%),
+        linear-gradient(180deg, var(--ivory), #efdad6);
+    }
+    .final__wrap { max-width: 860px; margin: 2rem auto 0; text-align: center; }
+    .envelope-button {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+      padding: .5rem;
+      border: 0;
+      background: transparent;
+      cursor: pointer;
+    }
+    .envelope {
+      position: relative;
+      width: min(330px, 82vw);
+      aspect-ratio: 3 / 2;
+      perspective: 1000px;
+      transition: transform .45s var(--ease);
+    }
+    .envelope-button:hover .envelope { transform: translateY(-4px) scale(1.015); }
+    .envelope__back {
+      position: absolute;
+      inset: 0;
+      border-radius: 14px;
+      background: linear-gradient(150deg, #f7e4d6, #ebc7c2);
+      box-shadow: 0 34px 70px -32px rgba(67, 19, 38, .62);
+    }
+    .envelope__front-left,
+    .envelope__front-right {
+      position: absolute;
+      inset: 0;
+      border-radius: 14px;
+      pointer-events: none;
+    }
+    .envelope__front-left {
+      background: linear-gradient(150deg, #efc9c4, #e4aaaF);
+      clip-path: polygon(0 0, 53% 58%, 0 100%);
+    }
+    .envelope__front-right {
+      background: linear-gradient(210deg, #f3d6ca, #e8b7b7);
+      clip-path: polygon(100% 0, 47% 58%, 100% 100%);
+    }
+    .envelope__flap {
+      position: absolute;
+      inset: 0;
+      z-index: 4;
+      border-radius: 14px 14px 0 0;
+      background: linear-gradient(150deg, #d995a5, #bd6f88);
+      clip-path: polygon(0 0, 100% 0, 50% 64%);
+      transform-origin: top center;
+      transform: rotateX(0deg);
+      backface-visibility: hidden;
+      transition: transform 1s var(--ease);
+    }
+    .envelope-button.is-open .envelope__flap { transform: rotateX(180deg); }
+    .envelope__letter {
+      position: absolute;
+      right: 8%;
+      bottom: 5%;
+      left: 8%;
+      z-index: 2;
+      height: 78%;
+      border-radius: 10px 10px 6px 6px;
+      background: linear-gradient(180deg, var(--ivory), #f8eee6);
+      box-shadow: 0 12px 30px -20px rgba(67, 19, 38, .6);
+      transform: translateY(0);
+      transition: transform 1s var(--ease) .18s;
+    }
+    .envelope-button.is-open .envelope__letter { transform: translateY(-54%); }
+    .envelope__letter::before {
+      content: "For Shabana";
+      position: absolute;
+      top: 24%;
+      right: 0;
+      left: 0;
+      color: var(--wine);
+      font-family: var(--font-script);
+      font-size: 1.7rem;
+    }
+    .envelope__seal {
+      position: absolute;
+      top: 52%;
+      left: 50%;
+      z-index: 6;
+      display: grid;
+      place-items: center;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      color: var(--wine-deep);
+      background: radial-gradient(circle at 34% 28%, var(--gold-soft), var(--gold) 74%);
+      box-shadow: 0 10px 24px -12px rgba(0, 0, 0, .58), inset 0 1px 0 rgba(255, 255, 255, .68);
+      transform: translate(-50%, -50%);
+      transition: opacity .3s ease;
+      font-family: var(--font-script);
+      font-size: 1.4rem;
+    }
+    .envelope-button.is-open .envelope__seal { opacity: 0; }
+    .envelope__caption { color: var(--wine); font-weight: 700; }
+    .final-letter {
+      margin-top: 2rem;
+      padding: clamp(1.55rem, 5vw, 3.2rem);
+      text-align: left;
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity .6s var(--ease), transform .6s var(--ease);
+    }
+    .final-letter.is-visible { opacity: 1; transform: none; }
+    .final-letter p { color: var(--ink); font-size: clamp(1rem, 2.1vw, 1.1rem); }
+    .final-letter p + p { margin-top: 1.05rem; }
+    .final-letter__opening {
+      color: var(--wine) !important;
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 4vw, 2rem) !important;
+      font-style: italic;
+      font-weight: 600;
+    }
+    .final-letter__emphasis {
+      color: var(--wine) !important;
+      font-family: var(--font-display);
+      font-size: clamp(1.3rem, 3.4vw, 1.85rem) !important;
+      font-style: italic;
+      font-weight: 600;
+      line-height: 1.35;
+    }
+    .final-letter__signature {
+      color: var(--rose-deep) !important;
+      font-family: var(--font-script);
+      font-size: clamp(2rem, 6vw, 2.9rem) !important;
+    }
+    .response-area { margin-top: 1.8rem; text-align: center; }
+    .response-area__label { color: var(--muted); font-size: .84rem; }
+    .response-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin-top: .8rem; }
+    .response-message {
+      min-height: 1.6em;
+      margin-top: 1rem;
+      color: var(--wine);
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-style: italic;
+      font-weight: 600;
+    }
+
+    /* ================================================================
+       19. FOOTER
+       ================================================================ */
+    .footer {
+      padding: clamp(3.4rem, 8vw, 5rem) 0;
+      color: var(--light);
+      text-align: center;
+      background: linear-gradient(150deg, var(--wine-deep), var(--night));
+    }
+    .footer__heart {
+      display: grid;
+      place-items: center;
+      width: 48px;
+      height: 48px;
+      margin: 0 auto 1rem;
+      padding: 0;
+      border: 1px solid rgba(255, 255, 255, .12);
+      border-radius: 50%;
+      color: var(--gold-soft);
+      background: rgba(255, 255, 255, .05);
+      cursor: pointer;
+      animation: heart-pulse 2.6s ease-in-out infinite;
+    }
+    .footer__heart svg { width: 23px; height: 23px; }
+    .footer__line {
+      color: var(--light);
+      font-family: var(--font-display);
+      font-size: clamp(1.15rem, 3vw, 1.55rem);
+      font-style: italic;
+    }
+    .footer__subline { margin-top: .45rem; color: var(--light-muted); font-size: .88rem; }
+    .footer__easter {
+      max-height: 0;
+      margin-top: 0;
+      overflow: hidden;
+      opacity: 0;
+      color: var(--gold-soft);
+      font-size: .9rem;
+      font-style: italic;
+      transition: max-height .6s var(--ease), opacity .6s ease, margin .6s var(--ease);
+    }
+    .footer__easter.is-visible { max-height: 160px; margin-top: 1rem; opacity: 1; }
+    @keyframes heart-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.12); } }
+
+    /* ================================================================
+       20. REVEALS
+       ================================================================ */
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .85s var(--ease), transform .85s var(--ease);
+    }
+    [data-reveal="left"] { transform: translateX(-28px); }
+    [data-reveal="right"] { transform: translateX(28px); }
+    [data-reveal].is-visible { opacity: 1; transform: none; }
+    .stagger > * { opacity: 0; transform: translateY(18px); }
+    .stagger.is-visible > * { animation: stagger-in .65s var(--ease) forwards; }
+    .stagger.is-visible > *:nth-child(2) { animation-delay: .07s; }
+    .stagger.is-visible > *:nth-child(3) { animation-delay: .14s; }
+    .stagger.is-visible > *:nth-child(4) { animation-delay: .21s; }
+    .stagger.is-visible > *:nth-child(5) { animation-delay: .28s; }
+    .stagger.is-visible > *:nth-child(6) { animation-delay: .35s; }
+    .stagger.is-visible > *:nth-child(7) { animation-delay: .42s; }
+    .stagger.is-visible > *:nth-child(8) { animation-delay: .49s; }
+    @keyframes stagger-in { to { opacity: 1; transform: none; } }
+
+    /* ================================================================
+       21. RESPONSIVE
+       ================================================================ */
+    @media (min-width: 640px) {
+      .validation__grid { grid-template-columns: repeat(3, 1fr); }
+      .lessons__grid { grid-template-columns: repeat(2, 1fr); }
+      .adore__grid { grid-template-columns: repeat(2, 1fr); }
+      .promise__grid { grid-template-columns: repeat(2, 1fr); }
+      .future__grid { grid-template-columns: repeat(2, 1fr); }
+      .timeline::before { left: 50%; transform: translateX(-50%); }
+      .timeline__item { width: 50%; padding: 0 2.4rem 2rem 0; }
+      .timeline__item:nth-child(even) { margin-left: 50%; padding: 0 0 2rem 2.4rem; }
+      .timeline__dot { left: auto; right: -9px; }
+      .timeline__item:nth-child(even) .timeline__dot { left: -9px; right: auto; }
+    }
+    @media (min-width: 900px) {
+      .hero__grid { grid-template-columns: minmax(330px, 440px) 1fr; }
+      .hero__copy { text-align: left; }
+      .hero__text { margin-left: 0; }
+      .hero__actions { justify-content: flex-start; }
+      .scroll-cue { display: flex; }
+      .sorry-photo__grid { grid-template-columns: minmax(360px, 540px) 1fr; }
+      .sorry-photo__copy { text-align: left; }
+      .sorry-photo__copy .heading, .sorry-photo__copy p { margin-left: 0; }
+      .lessons__grid { grid-template-columns: repeat(3, 1fr); }
+      .adore__grid { grid-template-columns: repeat(4, 1fr); }
+      .promise__grid { grid-template-columns: repeat(5, 1fr); }
+      .promise-card { min-height: 280px; }
+    }
+    @media (max-width: 580px) {
+      section { padding: 4.3rem 0; }
+      .container, .container--narrow { width: min(100% - 1.35rem, 1140px); }
+      .hero { min-height: auto; padding: 5rem 0 4.8rem; }
+      .hero__photo { width: min(350px, 94%); }
+      .hero__photo-badge { bottom: -12px; font-size: .69rem; }
+      .hero__actions { flex-direction: column; align-items: stretch; }
+      .hero__actions .btn { width: 100%; }
+      .glass-panel, .glass-card { border-radius: 24px; }
+      .sorry-photo__frame { padding: 7px; border-radius: 28px; }
+      .sorry-photo__frame-inner { border-radius: 22px; }
+      .sorry-photo__caption { right: .65rem; bottom: .65rem; left: .65rem; }
+      .miss__stack { min-height: 350px; }
+      .miss__card { min-height: 330px; }
+      .response-chips { flex-direction: column; align-items: stretch; }
+      .response-chips .btn { width: 100%; }
+      .music-control { max-width: 52vw; }
+      .music-control span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    }
+
+    /* ================================================================
+       22. FALLBACKS / REDUCED MOTION
+       ================================================================ */
+    @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+      .glass-panel, .glass-card, .glass-photo-frame, .floating-control,
+      .welcome__card, .sorry-photo__caption, .timeline__card {
+        background: rgba(255, 250, 244, .94);
+      }
+      .glass-panel--dark, .glass-card--dark, .timeline__card, .sorry-photo__caption {
+        color: var(--light);
+        background: rgba(42, 13, 28, .95);
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .001ms !important;
+      }
+      [data-reveal], [data-reveal="left"], [data-reveal="right"], .stagger > * {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .welcome__ambient, .cursor-glow { display: none !important; }
+    }
+  </style>
 </head>
 <body>
 
-<div class="welcome-overlay" id="welcomeOverlay">
-  <div class="ambient" aria-hidden="true">
-    <span class="petal petal--1"></span><span class="petal petal--2"></span><span class="petal petal--3"></span><span class="petal petal--4"></span>
-    <span class="petal petal--5"></span><span class="petal petal--6"></span><span class="petal petal--7"></span><span class="petal petal--8"></span>
-    <span class="bokeh bokeh--1"></span><span class="bokeh bokeh--2"></span><span class="bokeh bokeh--3"></span><span class="bokeh bokeh--4"></span>
-    <span class="spark spark--1"></span><span class="spark spark--2"></span><span class="spark spark--3"></span>
-    <span class="spark spark--4"></span><span class="spark spark--5"></span><span class="spark spark--6"></span>
+  <!-- ==============================================================
+       CINEMATIC WELCOME
+       ============================================================== -->
+  <div class="welcome" id="welcomeOverlay">
+    <div class="welcome__ambient" aria-hidden="true">
+      <span class="orb orb--gold"></span>
+      <span class="orb orb--rose"></span>
+      <span class="petal"></span><span class="petal"></span><span class="petal"></span>
+      <span class="petal"></span><span class="petal"></span><span class="petal"></span>
+      <span class="spark"></span><span class="spark"></span><span class="spark"></span><span class="spark"></span>
+    </div>
+    <div class="welcome__card">
+      <p class="welcome__mini">A private little corner, made only for uh</p>
+      <h1 class="welcome__title">For Shabana</h1>
+      <p class="welcome__subtitle">A little piece of my heart, made softly for uh.</p>
+      <p class="welcome__line" data-typewriter>Some apologies need more care than an ordinary message can hold.</p>
+      <button class="btn btn--primary welcome__button" id="openWebsite" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21s-8-4.8-8-11a4.7 4.7 0 0 1 8-2.9A4.7 4.7 0 0 1 20 10c0 6.2-8 11-8 11Z"/></svg>
+        <span>Open What My Heart Couldn’t Say</span>
+      </button>
+    </div>
   </div>
-  <div class="welcome-content">
-    <h1 class="welcome-title">For Shabana</h1>
-    <p class="welcome-subtitle">A little corner of the my heart made only for uh dear</p>
-    <p class="welcome-line" data-typewriter>Some feelings deserve more than an ordinary message.</p>
-    <button type="button" class="btn-primary welcome-btn" id="openBtn">
-      <span>Open ur Little Surprise cutie</span>
-    </button>
-  </div>
-</div>
 
-<div class="scroll-progress" aria-hidden="true"><span id="scrollProgressBar"></span></div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
 
-<main id="mainContent">
+  <!-- Fixed controls -->
+  <button class="floating-control music-control" id="musicToggle" type="button" aria-pressed="false" aria-label="Play background music">
+    <svg class="play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+    <svg class="pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+    <span>Our Song</span>
+  </button>
 
-  <section class="hero" id="hero" aria-labelledby="hero-heading">
-    <div class="container hero-grid">
-      <div class="hero-image-wrap" data-reveal>
-        <div class="hero-image-frame">
-          <img
-            src="couple.jpg"
-            alt="A warm portrait of Zaid and Shabana together"
-            class="hero-photo"
-            width="900"
-            height="1125"
-            loading="eager"
-            fetchpriority="high">
+  <button class="floating-control back-to-top" id="backToTop" type="button" aria-label="Back to the top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <audio id="bgMusic" loop preload="metadata">
+    <source src="love-story.mp3" type="audio/mpeg">
+  </audio>
+
+  <main>
+    <!-- ============================================================
+         HERO — original image remains here
+         ============================================================ -->
+    <section class="hero" id="hero" aria-labelledby="heroTitle">
+      <span class="orb orb--rose hero__orb--one" aria-hidden="true"></span>
+      <span class="orb orb--gold hero__orb--two" aria-hidden="true"></span>
+
+      <div class="container hero__grid">
+        <div class="hero__photo-wrap" data-reveal="left">
+          <div class="hero__photo" id="heroPhoto">
+            <div class="hero__photo-inner">
+              <img src="couple.jpg" alt="A warm portrait of Zaid and Shabana together" width="900" height="1125" loading="eager" fetchpriority="high">
+            </div>
+            <span class="hero__photo-badge"><span aria-hidden="true">✦</span> Made with honesty, love and no pressure</span>
+          </div>
+        </div>
+
+        <div class="hero__copy" data-reveal="right">
+          <p class="hero__kicker"><span aria-hidden="true">✦</span> Even in this silence</p>
+          <h2 class="hero__title" id="heroTitle"><span class="script">Shabana,</span> uh still mean more to me than I know how to explain.</h2>
+          <p class="hero__text">This is not a grand attempt to erase what happened. It is a quiet place where I can admit that I am sorry, tell uh that ur feelings matter, and remind uh that our bond is still precious to me.</p>
+          <p class="hero__note"><span aria-hidden="true"></span> Read slowly. There is no pressure hidden anywhere here.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#apology">Read My Apology</a>
+            <a class="btn btn--glass" href="#sorryPhoto">See What I Wish I Could Say in Person</a>
+          </div>
         </div>
       </div>
-      <div class="hero-text" data-reveal>
-        <h2 id="hero-heading" class="hero-heading"><span class="script-accent">Shabana,</span> uh entered my life quietly — and somehow made everything feel more beautiful.</h2>
-        <p class="hero-paragraph">This isn't just a website. It's a small collection of feelings that ordinary messages could never quite explain.</p>
-      </div>
-    </div>
-    <a href="#letter" class="scroll-cue" aria-label="Scroll to continue reading">
-      <span class="scroll-cue-line"></span>
-      <span>Keep reading</span>
-    </a>
-  </section>
 
-  <section class="letter-section" id="letter" aria-labelledby="letter-heading">
-    <div class="container">
-      <p class="eyebrow text-center" data-reveal>READ SLOWLY</p>
-      <h2 id="letter-heading" class="section-heading text-center" data-reveal>A Letter, Just for uh</h2>
-      <div class="letter-card" data-reveal>
-        <p class="letter-opening">Dear Shabana,</p>
-        <p>Sometimes I wonder how someone becomes such a meaningful part of another person's life so naturally. uh never needed grand gestures to become special to me — it happened quietly, through our small conversations, your kindness, your simplicity, ur shy nature, ur honesty, and the peaceful feeling I get every time we talk.</p>
-        <p>You have a beautiful way of making ordinary moments feel memorable. Even a short conversation with uh can become the best part of my day. The more I understand uh, the more grateful I feel that our paths crossed.</p>
-        <p>I may not always find the perfect words, but there is one thing I always want uh to know — ur feelings, ur comfort, ur happiness, ur dreams, and ur dignity will always matter to me.</p>
-        <p>Thank you for being exactly who u are.</p>
-        <p class="letter-signature">— Zads</p>
-      </div>
-      <blockquote class="quote-block" data-reveal>
-        <p>u are not only someone I love.<br>u are someone I genuinely respect.</p>
-      </blockquote>
-    </div>
-  </section>
+      <a class="scroll-cue" href="#apology" aria-label="Continue to the apology section">Keep reading</a>
+    </section>
 
-  <section class="adore-section" id="adore" aria-labelledby="adore-heading">
-    <div class="container">
-      <p class="eyebrow text-center" data-reveal>IN NO PARTICULAR ORDER</p>
-      <h2 id="adore-heading" class="section-heading text-center" data-reveal>Little Things I Adore About u</h2>
-      <div class="adore-grid" id="adoreGrid" data-reveal>
-        <article class="adore-card">
-          <span class="adore-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4-3.5-8-7-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 4-4 7.5-8 11Z"/></svg></span>
-          <h3>ur Gentle Heart</h3>
-          <p>The way u care about people says more about uh than any words ever could.</p>
-        </article>
-        <article class="adore-card">
-          <span class="adore-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c9 0 14-6 15-16-10 0-15 6-15 16Z"/><path d="M5 19c3-4 7-8 12-11"/></svg></span>
-          <h3>ur Simplicity</h3>
-          <p>u never need to try too hard to be beautiful — ur natural self is already special.</p>
-        </article>
-        <article class="adore-card">
-          <span class="adore-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 13.2c1 1.3 2.2 2 3.5 2s2.5-.7 3.5-2"/><path d="M9 9.8h.01M15 9.8h.01"/></svg></span>
-          <h3>ur Shy Smile</h3>
-          <p>It carries a softness that can make an ordinary moment unforgettable.</p>
-        </article>
-        <article class="adore-card">
-          <span class="adore-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 8.5v7M8.5 12h7"/></svg></span>
-          <h3>ur Dedication</h3>
-          <p>Doctor Shabana, ur hard work and sincerity always make me proud.</p>
-        </article>
-        <article class="adore-card">
-          <span class="adore-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9Z"/><path d="M16 10.5h1.5a2.3 2.3 0 0 1 0 4.6H16"/><path d="M7.5 4.5c-.6 1 .5 1.4 0 2.4M11.5 4.5c-.6 1 .5 1.4 0 2.4"/></svg></span>
-          <h3>The Comfort u Bring</h3>
-          <p>Talking to you feels peaceful, familiar, and safe.</p>
-        </article>
-        <article class="adore-card">
-          <span class="adore-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5Z"/></svg></span>
-          <h3>ur Beautiful Dreams</h3>
-          <p>I love how ur heart holds faith, family, kindness, and a meaningful future.</p>
-        </article>
-        <article class="adore-card">
-          <span class="adore-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v4M12 16v4M4 12h4M16 12h4M6.5 6.5l2 2M15.5 15.5l2 2M17.5 6.5l-2 2M8.5 15.5l-2 2"/></svg></span>
-          <h3>Your Playful Side</h3>
-          <p>From doctor-patient teasing to endless conversations, u make life feel lighter.</p>
-        </article>
-        <article class="adore-card">
-          <span class="adore-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-8.5"/><path d="M12 12.5C7.5 12.5 5.5 9 5.5 9S7.5 4.5 12 4.5 18.5 9 18.5 9s-2 3.5-6.5 3.5Z"/></svg></span>
-          <h3>The Person u're Becoming</h3>
-          <p>I admire not only who u are today, but the beautiful person u're growing into.</p>
-        </article>
+    <!-- ============================================================
+         APOLOGY LETTER
+         ============================================================ -->
+    <section class="apology" id="apology" aria-labelledby="apologyTitle">
+      <span class="orb orb--rose apology__orb" aria-hidden="true"></span>
+      <div class="container container--narrow text-center">
+        <p class="eyebrow" data-reveal>Before anything else</p>
+        <h2 class="heading" id="apologyTitle" data-reveal>I’m Sorry, Truly.</h2>
+        <p class="subheading" data-reveal>This part is not decorated to make the hurt look smaller. It is written to acknowledge it honestly.</p>
       </div>
-    </div>
-  </section>
 
-  <section class="memories-section" id="memories" aria-labelledby="memories-heading">
-    <div class="container">
-      <p class="eyebrow text-center" data-reveal>LOOKING BACK</p>
-      <h2 id="memories-heading" class="section-heading text-center" data-reveal>Our Little Universe</h2>
-      <p class="section-subtitle text-center" style="margin-left:auto;margin-right:auto;" data-reveal>Built from ordinary moments that became special because they were ours.</p>
-      <ol class="timeline" id="timelineList" data-reveal>
-        <li class="timeline-item"><span class="timeline-dot" aria-hidden="true"></span><p>The Doctor Nads and her favourite patient.</p></li>
-        <li class="timeline-item"><span class="timeline-dot" aria-hidden="true"></span><p>Calls that felt like five minutes, even when they lasted much longer.</p></li>
-        <li class="timeline-item"><span class="timeline-dot" aria-hidden="true"></span><p>The special tea that's still remembered.</p></li>
-        <li class="timeline-item"><span class="timeline-dot" aria-hidden="true"></span><p>A mehndi colour that apparently became darker because of someone.</p></li>
-        <li class="timeline-item"><span class="timeline-dot" aria-hidden="true"></span><p>Endless teasing, followed by an even sweeter conversation.</p></li>
-        <li class="timeline-item"><span class="timeline-dot" aria-hidden="true"></span><p>Small gifts carrying much bigger feelings.</p></li>
-        <li class="timeline-item"><span class="timeline-dot" aria-hidden="true"></span><p>The comfort of knowing we have so much time for endless conversations.</p></li>
-        <li class="timeline-item"><span class="timeline-dot" aria-hidden="true"></span><p>A favourite person, slowly becoming home.</p></li>
-      </ol>
-    </div>
-  </section>
+      <div class="container">
+        <article class="glass-panel apology__letter" data-reveal>
+          <p class="apology__opening">Dear Shabana,</p>
+          <p>Before memories, promises, or beautiful words, there is one thing I need to say clearly: I am sorry.</p>
+          <p>I am sorry for the part of my words, reactions, timing, or stubbornness that made ur heart feel heavy. I never wanted distance between us, and I never want ur feelings to feel smaller simply because I was unable to understand them properly in that moment.</p>
+          <p>This page is not me asking uh to forget everything immediately. It is my way of accepting that what uh felt was real, and that I should have handled the moment with more patience, softness, and understanding.</p>
+          <p>I miss our talks, our little jokes, and the comfort of knowing that even an ordinary day could become special after speaking to uh. But I also respect ur silence. ur space is not something I want to fight against; it is something I want to honour.</p>
+          <p>Whenever uh feel ready, I want to listen without rushing to defend myself. I want to understand what hurt, learn from it, and become better—not only because I miss uh, but because ur heart deserves that care.</p>
+          <p>I cannot undo a difficult moment, but I can learn from it and become softer in the moments that come next.</p>
+          <p>I am truly sorry, Shabana.</p>
+          <p class="apology__signature">— Zaid / Zads</p>
+        </article>
 
-  <section class="feelings-section" id="feelings" aria-labelledby="feelings-heading">
-    <div class="container">
-      <p class="eyebrow text-center" data-reveal>WHENEVER U'RE READY</p>
-      <h2 id="feelings-heading" class="section-heading text-center" data-reveal>One More Feeling?</h2>
-      <div class="feeling-card" id="feelingCard" data-reveal>
-        <p class="feeling-text" id="feelingText">Tap the button whenever u're ready for one more feeling.</p>
-        <p class="feeling-progress" id="feelingProgress" hidden></p>
+        <blockquote class="apology__quote" data-reveal>
+          “I am sorry—not only because I miss uh, but because ur heart never deserved to feel heavy because of me.”
+        </blockquote>
       </div>
-      <button type="button" class="btn-primary" id="unlockBtn">Unlock Another Feeling</button>
-    </div>
-  </section>
+    </section>
 
-  <section class="promise-section" id="promise" aria-labelledby="promise-heading">
-    <div class="container">
-      <p class="eyebrow text-center" data-reveal>LOOKING AHEAD</p>
-      <h2 id="promise-heading" class="section-heading text-center" data-reveal>What I Can Promise u</h2>
-      <div class="promise-card" data-reveal>
-        <p>I can't promise that every day will be perfect.</p>
-        <p>But I can promise to keep learning u, listening to u, respecting ur feelings, standing beside ur dreams, and choosing understanding even when life becomes difficult.</p>
-        <p>I want our relationship to feel like friendship, comfort, trust, laughter, family, faith — a safe place where both of us can grow.</p>
-        <p class="promise-emphasis">Not a perfect story — but a sincere one, written together.</p>
-      </div>
-      <div class="pillars" id="pillarsGrid" data-reveal>
-        <div class="pillar"><h3>Respect</h3><p>ur voice, ur choices, ur feelings will always matter.</p></div>
-        <div class="pillar"><h3>Understanding</h3><p>Space to be human, and to be seen without judgment.</p></div>
-        <div class="pillar"><h3>Togetherness</h3><p>Facing life's seasons side by side, never alone.</p></div>
-      </div>
-    </div>
-  </section>
+    <!-- ============================================================
+         NEW SORRY PHOTO
+         ============================================================ -->
+    <section class="sorry-photo" id="sorryPhoto" aria-labelledby="sorryPhotoTitle">
+      <div class="container sorry-photo__grid">
+        <div class="glass-photo-frame sorry-photo__frame" data-reveal="left">
+          <div class="sorry-photo__frame-inner">
+            <img src="sorry-memory.jpg" alt="Zaid and Shabana holding a pink bouquet with an I'm Sorry card and thoughtful gifts" width="1103" height="1379" loading="lazy">
+            <span class="sorry-photo__ribbon"><span aria-hidden="true">✦</span> A sorry wrapped with care</span>
+            <p class="sorry-photo__caption">Flowers, gifts, and one quiet wish: that ur smile returns naturally, never because uh felt pressured.</p>
+          </div>
+        </div>
 
-  <section class="dua-section" id="dua" aria-labelledby="dua-heading">
-    <div class="container">
-      <div class="dua-card" data-reveal>
-        <svg class="dua-motif" viewBox="0 0 64 64" width="52" height="52" aria-hidden="true" fill="currentColor">
-          <path d="M40 10a20 20 0 1 0 10.5 37A16 16 0 0 1 40 10z"/>
-          <circle cx="14" cy="18" r="1.6"/>
-          <circle cx="50" cy="48" r="1.3"/>
-          <circle cx="18" cy="44" r="1"/>
-        </svg>
-        <p class="eyebrow eyebrow--light">WITH FAITH</p>
-        <h2 id="dua-heading" class="section-heading section-heading--light">A Quiet Dua</h2>
-        <p>My dua isn't only that we stay together, but that Allah places peace, respect, barakah, understanding, and goodness in everything written for us.</p>
-        <p>May our future always bring us closer to kindness, family, faith, and the best versions of ourselves.</p>
-        <p class="dua-ameen">Ameen.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="final-section" id="final-surprise" aria-labelledby="final-heading">
-    <div class="container">
-      <p class="eyebrow text-center" data-reveal>ALMOST THERE</p>
-      <h2 id="final-heading" class="section-heading text-center" data-reveal>One Last Thing Is Waiting for uh…</h2>
-      <div class="final-wrap" data-reveal>
-        <button type="button" class="envelope-btn" id="envelopeBtn" aria-expanded="false" aria-controls="finalMessage" aria-label="Open your final message">
-          <span class="envelope" aria-hidden="true">
-            <span class="envelope-back"></span>
-            <span class="envelope-flap"></span>
-            <span class="envelope-seal">Z&amp;S</span>
-          </span>
-          <span class="envelope-caption">Open My Final Message</span>
-        </button>
-        <div class="final-message" id="finalMessage" hidden>
-          <p>Shabana,</p>
-          <p>Thank uh for becoming such a beautiful part of my life.</p>
-          <p>No website, paragraph, gift, or song could completely explain what your presence means to me — but I hope this little surprise reminds uh of one simple truth:</p>
-          <p class="final-message__emphasis">You are deeply valued.<br>uh are genuinely respected.<br>And uh are loved, with a sincere heart.</p>
-          <p>With endless duas and a slightly dramatic amount of affection,</p>
-          <p class="final-message__signature">Zaid <span aria-hidden="true">♥</span></p>
+        <div class="sorry-photo__copy" data-reveal="right">
+          <p class="eyebrow eyebrow--light">If I could say it without a screen</p>
+          <h2 class="heading heading--light" id="sorryPhotoTitle">I Would Hand Uh This in Person.</h2>
+          <p>I would bring uh flowers, stand quietly in front of uh, and say this without hiding behind perfect words: I am sorry.</p>
+          <p>Not only because I want our conversations back, but because I never wanted to become a reason for heaviness in ur heart. The gifts would only be the wrapping—the real apology would be in my honesty, my listening, and the way I behave after it.</p>
+          <span class="sorry-photo__honesty">No pressure. No dramatic promise. Just honesty.</span>
         </div>
       </div>
+    </section>
+
+    <!-- ============================================================
+         NOT TRYING TO WIN
+         ============================================================ -->
+    <section class="not-winning" aria-labelledby="notWinningTitle">
+      <div class="container">
+        <div class="glass-panel not-winning__panel" data-reveal>
+          <p class="eyebrow">What matters more than an argument</p>
+          <h2 class="visually-hidden" id="notWinningTitle">I am not trying to win an argument</h2>
+          <p class="not-winning__line">I am not trying to prove that I was right.</p>
+          <p class="not-winning__line">I am not trying to make uh feel wrong.</p>
+          <p class="not-winning__line">I am trying to <strong>protect something precious.</strong></p>
+          <p class="not-winning__line">I choose understanding over ego, peace over stubbornness, and us over a pointless argument.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         IF STILL UPSET
+         ============================================================ -->
+    <section class="validation" id="space" aria-labelledby="spaceTitle">
+      <div class="container text-center">
+        <p class="eyebrow" data-reveal>Even if uh are still upset</p>
+        <h2 class="heading" id="spaceTitle" data-reveal>ur Feelings Do Not Need to Hurry.</h2>
+        <p class="subheading" data-reveal>If uh need more time, I understand. I will not turn my apology into another form of pressure.</p>
+
+        <div class="validation__grid stagger" data-reveal>
+          <article class="glass-card value-card">
+            <span class="value-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-8-4.8-8-11a4.7 4.7 0 0 1 8-2.9A4.7 4.7 0 0 1 20 10c0 6.2-8 11-8 11Z"/></svg></span>
+            <h3>ur Feelings Are Valid</h3>
+            <p>I do not want to explain ur hurt away. I want to understand it properly.</p>
+          </article>
+          <article class="glass-card value-card">
+            <span class="value-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5v5l3 2"/></svg></span>
+            <h3>ur Space Is Respected</h3>
+            <p>Take the time uh need. Care should never make ur heart feel cornered.</p>
+          </article>
+          <article class="glass-card value-card">
+            <span class="value-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 15c4-6 12-6 16 0"/><path d="M8 15v4M16 15v4M12 5v5"/></svg></span>
+            <h3>My Intention Is Peace</h3>
+            <p>Behind this page is no demand—only care, accountability, and hope.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         LESSONS
+         ============================================================ -->
+    <section class="lessons" aria-labelledby="lessonsTitle">
+      <div class="container text-center">
+        <p class="eyebrow" data-reveal>What this silence taught me</p>
+        <h2 class="heading" id="lessonsTitle" data-reveal>Love Needs Softer Habits.</h2>
+        <p class="subheading" data-reveal>Being sorry should change the next moment—not only decorate the previous one.</p>
+
+        <div class="lessons__grid stagger" data-reveal>
+          <article class="glass-card lesson-card">
+            <span class="lesson-card__number">01</span>
+            <h3>Listen Before Reacting</h3>
+            <p>A fast defence can make someone feel unheard. I want to understand first.</p>
+          </article>
+          <article class="glass-card lesson-card">
+            <span class="lesson-card__number">02</span>
+            <h3>Pause Before Replying</h3>
+            <p>A quick reply can create a long silence. Patience can protect what matters.</p>
+          </article>
+          <article class="glass-card lesson-card">
+            <span class="lesson-card__number">03</span>
+            <h3>Ask, Don’t Assume</h3>
+            <p>Questions create clarity. Assumptions quietly create distance.</p>
+          </article>
+          <article class="glass-card lesson-card">
+            <span class="lesson-card__number">04</span>
+            <h3>Keep Ego Small</h3>
+            <p>Having the last word is never more valuable than keeping peace between us.</p>
+          </article>
+          <article class="glass-card lesson-card">
+            <span class="lesson-card__number">05</span>
+            <h3>Make Honesty Feel Safe</h3>
+            <p>Love should feel gentle enough for both hearts to speak without fear.</p>
+          </article>
+          <article class="glass-card lesson-card">
+            <span class="lesson-card__number">06</span>
+            <h3>Let Actions Continue the Apology</h3>
+            <p>Beautiful words matter only when better behaviour follows them.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ADORE
+         ============================================================ -->
+    <section class="adore" id="adore" aria-labelledby="adoreTitle">
+      <div class="container text-center">
+        <p class="eyebrow" data-reveal>Things silence cannot erase</p>
+        <h2 class="heading" id="adoreTitle" data-reveal>The Little Things I Still Adore About Uh.</h2>
+        <p class="subheading" data-reveal>Not an idealised version of uh—just the real, simple, beautiful person I have come to value.</p>
+
+        <div class="adore__grid stagger" data-reveal>
+          <article class="glass-card adore-card">
+            <span class="adore-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-8-4.8-8-11a4.7 4.7 0 0 1 8-2.9A4.7 4.7 0 0 1 20 10c0 6.2-8 11-8 11Z"/></svg></span>
+            <h3>ur Gentle Heart</h3>
+            <p>The care uh carry for people quietly says more than grand words ever could.</p>
+          </article>
+          <article class="glass-card adore-card">
+            <span class="adore-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20c9 0 14-6 15-16-10 0-15 6-15 16Z"/><path d="M5 19c3-4 7-8 12-11"/></svg></span>
+            <h3>ur Simplicity</h3>
+            <p>uh never need to try too hard to be special. ur natural self already is.</p>
+          </article>
+          <article class="glass-card adore-card">
+            <span class="adore-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 13.5c1.1 1.3 2.2 1.9 3.5 1.9s2.5-.6 3.5-1.9"/><path d="M9 9.7h.01M15 9.7h.01"/></svg></span>
+            <h3>ur Shy Smile</h3>
+            <p>It has a softness that can make an ordinary moment stay in my memory.</p>
+          </article>
+          <article class="glass-card adore-card">
+            <span class="adore-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="8.5"/></svg></span>
+            <h3>Doctor Shabana’s Dedication</h3>
+            <p>ur sincerity, effort, and quiet ambition always give me another reason to feel proud.</p>
+          </article>
+          <article class="glass-card adore-card">
+            <span class="adore-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9Z"/><path d="M16 10.5h1.5a2.3 2.3 0 0 1 0 4.6H16"/></svg></span>
+            <h3>The Comfort ur Presence Brings</h3>
+            <p>Some conversations entertain. Talking to uh often felt like peace.</p>
+          </article>
+          <article class="glass-card adore-card">
+            <span class="adore-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg></span>
+            <h3>ur Family-Oriented Heart</h3>
+            <p>I admire how faith, family, respect, and responsibility live naturally in ur dreams.</p>
+          </article>
+          <article class="glass-card adore-card">
+            <span class="adore-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 4v4M12 16v4M4 12h4M16 12h4M6.5 6.5l2 2M15.5 15.5l2 2M17.5 6.5l-2 2M8.5 15.5l-2 2"/></svg></span>
+            <h3>ur Playful Side</h3>
+            <p>The teasing, little jokes, and Doctor Sahiba moments make everything feel lighter.</p>
+          </article>
+          <article class="glass-card adore-card">
+            <span class="adore-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21v-8.5"/><path d="M12 12.5C7.5 12.5 5.5 9 5.5 9S7.5 4.5 12 4.5 18.5 9 18.5 9s-2 3.5-6.5 3.5Z"/></svg></span>
+            <h3>The Person uh Are Becoming</h3>
+            <p>I admire who uh are today and the thoughtful, strong person uh continue to become.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MEMORIES
+         ============================================================ -->
+    <section class="memories" id="memories" aria-labelledby="memoriesTitle">
+      <div class="container text-center">
+        <p class="eyebrow eyebrow--light" data-reveal>Not perfect moments—just ours</p>
+        <h2 class="heading heading--light" id="memoriesTitle" data-reveal>Our Little Universe.</h2>
+        <p class="subheading subheading--light" data-reveal>Small conversations, private jokes, dreams and duas that slowly became meaningful because they belonged to us.</p>
+
+        <ol class="timeline stagger" data-reveal>
+          <li class="timeline__item"><span class="timeline__dot" aria-hidden="true"></span><p class="timeline__card">Doctor Sahiba and the favourite patient who somehow always needed one more appointment.</p></li>
+          <li class="timeline__item"><span class="timeline__dot" aria-hidden="true"></span><p class="timeline__card">Calls that felt like five minutes even when the clock clearly disagreed.</p></li>
+          <li class="timeline__item"><span class="timeline__dot" aria-hidden="true"></span><p class="timeline__card">That special tea, remembered because the feeling behind it was even sweeter.</p></li>
+          <li class="timeline__item"><span class="timeline__dot" aria-hidden="true"></span><p class="timeline__card">Mehndi-colour teasing and the kind of little jokes that only make sense to us.</p></li>
+          <li class="timeline__item"><span class="timeline__dot" aria-hidden="true"></span><p class="timeline__card">Feeling proud of ur college journey, ur hard work, and every topper moment.</p></li>
+          <li class="timeline__item"><span class="timeline__dot" aria-hidden="true"></span><p class="timeline__card">Small gifts carrying feelings much larger than their boxes.</p></li>
+          <li class="timeline__item"><span class="timeline__dot" aria-hidden="true"></span><p class="timeline__card">Future driving lessons, road-trip dreams, and the laughter I imagine between wrong turns.</p></li>
+          <li class="timeline__item"><span class="timeline__dot" aria-hidden="true"></span><p class="timeline__card">A shared hope for Umrah, family, faith, and a future with barakah.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         THINGS I MISS
+         ============================================================ -->
+    <section class="miss" aria-labelledby="missTitle">
+      <div class="container text-center">
+        <p class="eyebrow" data-reveal>Without making uh responsible for my feelings</p>
+        <h2 class="heading" id="missTitle" data-reveal>Things I Quietly Miss.</h2>
+        <p class="subheading" data-reveal>Missing uh is honest. Respecting ur need for time is equally important.</p>
+
+        <div class="miss__stack" id="missStack" data-reveal>
+          <article class="glass-panel miss__card is-active">
+            <p class="miss__quote">“I miss the way our conversations made ordinary days feel softer.”</p>
+            <p class="miss__note">Not because every conversation was extraordinary—because speaking to uh made it feel that way.</p>
+          </article>
+          <article class="glass-panel miss__card">
+            <p class="miss__quote">“I miss ur little replies that somehow stayed in my mind much longer.”</p>
+            <p class="miss__note">Some words become memories because of the person who said them.</p>
+          </article>
+          <article class="glass-panel miss__card">
+            <p class="miss__quote">“I miss our Doctor Sahiba and favourite-patient nonsense.”</p>
+            <p class="miss__note">The kind of silliness that made the bond feel easy and ours.</p>
+          </article>
+          <article class="glass-panel miss__card">
+            <p class="miss__quote">“I miss the comfort—not only the talking.”</p>
+            <p class="miss__note">The peace behind the messages mattered as much as the messages themselves.</p>
+          </article>
+          <article class="glass-panel miss__card">
+            <p class="miss__quote">“I miss the version of us that chose softness.”</p>
+            <p class="miss__note">And I hope we can become an even more understanding version someday.</p>
+          </article>
+        </div>
+
+        <div class="miss__controls" data-reveal>
+          <button class="round-btn" id="missPrev" type="button" aria-label="Previous memory">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <button class="round-btn" id="missNext" type="button" aria-label="Next memory">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         HONEST FEELINGS
+         ============================================================ -->
+    <section class="feelings" id="feelings" aria-labelledby="feelingsTitle">
+      <div class="container text-center">
+        <p class="eyebrow" data-reveal>Whenever uh feel ready</p>
+        <h2 class="heading" id="feelingsTitle" data-reveal>One More Honest Feeling?</h2>
+        <p class="subheading" data-reveal>Each tap opens one thought I would say softly, not all at once.</p>
+
+        <div class="glass-panel feeling-box" id="feelingBox" data-reveal>
+          <p class="feeling-box__text" id="feelingText">Tap below whenever uh are ready for one more honest thought.</p>
+          <p class="feeling-box__progress" id="feelingProgress">Waiting gently</p>
+        </div>
+
+        <div class="feelings__action" data-reveal>
+          <button class="btn btn--primary" id="feelingButton" type="button">Open Another Honest Feeling</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROMISES
+         ============================================================ -->
+    <section class="promise" id="promise" aria-labelledby="promiseTitle">
+      <div class="container text-center">
+        <p class="eyebrow" data-reveal>What I want to do better</p>
+        <h2 class="heading" id="promiseTitle" data-reveal>Promises That Sound Like Actions.</h2>
+        <p class="subheading" data-reveal>Not dramatic claims. Just practical ways I want to become safer, calmer, and more understanding for us.</p>
+
+        <div class="promise__grid stagger" data-reveal>
+          <article class="glass-card promise-card">
+            <span class="promise-card__number">01</span>
+            <h3>Listen Completely</h3>
+            <p>Not prepare my defence while uh are still trying to explain ur heart.</p>
+          </article>
+          <article class="glass-card promise-card">
+            <span class="promise-card__number">02</span>
+            <h3>Reply With Patience</h3>
+            <p>Pause when emotions are high, so my words do not create unnecessary hurt.</p>
+          </article>
+          <article class="glass-card promise-card">
+            <span class="promise-card__number">03</span>
+            <h3>Ask Instead of Assume</h3>
+            <p>Give ur meaning a fair chance before creating my own version of it.</p>
+          </article>
+          <article class="glass-card promise-card">
+            <span class="promise-card__number">04</span>
+            <h3>Respect Feelings and Space</h3>
+            <p>Care for uh without turning care into control, urgency, or pressure.</p>
+          </article>
+          <article class="glass-card promise-card">
+            <span class="promise-card__number">05</span>
+            <h3>Protect Our Peace</h3>
+            <p>Remember that the bond matters more than winning a temporary disagreement.</p>
+          </article>
+        </div>
+
+        <p class="promise__truth" data-reveal>I cannot promise that I will never make a mistake. I can promise not to treat the same mistake as something normal.</p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FUTURE
+         ============================================================ -->
+    <section class="future" aria-labelledby="futureTitle">
+      <div class="container text-center">
+        <p class="eyebrow" data-reveal>What I still hope we can build</p>
+        <h2 class="heading" id="futureTitle" data-reveal>A Relationship That Feels Like Home.</h2>
+        <p class="subheading" data-reveal>Warm, respectful, faith-aware, family-oriented, honest, playful, and safe for both hearts.</p>
+
+        <div class="glass-panel future__panel" data-reveal>
+          <div class="future__grid stagger is-visible">
+            <article class="future__item"><span>1</span><div><h3>Friendship Inside Love</h3><p>A bond where laughter and comfort stay alive even as responsibilities grow.</p></div></article>
+            <article class="future__item"><span>2</span><div><h3>Trust Without Fear</h3><p>A space where both of us can speak honestly and still feel respected.</p></div></article>
+            <article class="future__item"><span>3</span><div><h3>Family and Faith</h3><p>A future rooted in dignity, duas, elders’ respect, and what is good for us.</p></div></article>
+            <article class="future__item"><span>4</span><div><h3>Growth Without Pressure</h3><p>Supporting each other’s dreams without making love feel like a burden.</p></div></article>
+            <article class="future__item"><span>5</span><div><h3>Kind Communication</h3><p>Choosing clarity, patience, and softness even during difficult moments.</p></div></article>
+            <article class="future__item"><span>6</span><div><h3>A Safe Partnership</h3><p>Two people who can be human, apologise, learn, and continue with more wisdom.</p></div></article>
+          </div>
+          <p class="future__closing">Not a perfect story—just a sincere one where both hearts feel heard.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         OPTIONAL VIDEO — automatically shown only if our-video.mp4 exists
+         ============================================================ -->
+    <section class="video-memory" id="videoMemory" aria-labelledby="videoTitle" data-video-src="our-video.mp4">
+      <div class="container text-center">
+        <p class="eyebrow eyebrow--light">One moving memory</p>
+        <h2 class="heading heading--light" id="videoTitle">A Little Moment I Wanted Uh to See.</h2>
+        <p class="subheading subheading--light">This section appears automatically only when a file named <strong>our-video.mp4</strong> exists in the same folder.</p>
+        <div class="glass-panel glass-panel--dark video-memory__frame">
+          <video id="ourVideo" controls playsinline preload="metadata">
+            <source src="our-video.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         DUA
+         ============================================================ -->
+    <section class="dua" id="dua" aria-labelledby="duaTitle">
+      <div class="container">
+        <div class="glass-panel glass-panel--dark dua__card" data-reveal>
+          <svg class="dua__motif" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><path d="M40 9a21 21 0 1 0 11.2 38.8A16.5 16.5 0 0 1 40 9Z"/><circle cx="15" cy="18" r="1.7"/><circle cx="50" cy="48" r="1.4"/><circle cx="18" cy="45" r="1.1"/></svg>
+          <p class="eyebrow eyebrow--light">With faith</p>
+          <h2 class="heading heading--light" id="duaTitle">A Quiet Dua.</h2>
+          <p>Ya Allah, place peace where there is heaviness, understanding where there was confusion, softness where words became sharp, and barakah in whatever is best for us.</p>
+          <p>Protect our hearts from ego, protect our bond from misunderstanding, and guide us toward kindness, respect, patience, and the best versions of ourselves.</p>
+          <p>If this relationship is good for our deen, our families, and our future, make its path gentle, sincere, and full of goodness.</p>
+          <p class="dua__ameen">Ameen.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FINAL ENVELOPE
+         ============================================================ -->
+    <section class="final" id="final" aria-labelledby="finalTitle">
+      <div class="container text-center">
+        <p class="eyebrow" data-reveal>One last thing</p>
+        <h2 class="heading" id="finalTitle" data-reveal>A Letter I Hope Uh Open Slowly.</h2>
+        <p class="subheading" data-reveal>This is not an ending. It is an honest attempt to make the next chapter softer.</p>
+
+        <div class="final__wrap" data-reveal>
+          <button class="envelope-button" id="envelopeButton" type="button" aria-expanded="false" aria-controls="finalLetter">
+            <span class="envelope" aria-hidden="true">
+              <span class="envelope__back"></span>
+              <span class="envelope__letter"></span>
+              <span class="envelope__front-left"></span>
+              <span class="envelope__front-right"></span>
+              <span class="envelope__flap"></span>
+              <span class="envelope__seal">Z&amp;S</span>
+            </span>
+            <span class="envelope__caption">Open My Final Message</span>
+          </button>
+
+          <article class="glass-panel final-letter" id="finalLetter" hidden>
+            <p class="final-letter__opening">Shabana,</p>
+            <p>I know a beautiful page cannot solve everything. Real apologies need better behaviour, better listening, and time.</p>
+            <p>Still, I wanted to make this because uh matter enough for me to put care into the way I say sorry.</p>
+            <p>I am sorry for the hurt, the misunderstanding, and the distance that followed. I do not want to force a reply or rush ur heart. I only want uh to know that I am here with respect, sincerity, and a genuine wish to make things better.</p>
+            <p>If ur heart still has even a little space for a softer conversation someday, I would love to meet uh there—not with ego, not with excuses, but with patience.</p>
+            <p>Until then, take ur time.</p>
+            <p class="final-letter__emphasis">uh are deeply valued.<br>ur feelings are respected.<br>And my dua for ur happiness remains sincere.</p>
+            <p class="final-letter__signature">— Zaid</p>
+            <p class="final-letter__emphasis">Can we let this be a pause—not the ending?</p>
+
+            <div class="response-area">
+              <p class="response-area__label">No reply is sent from these buttons. They only reveal what I want uh to know.</p>
+              <div class="response-chips">
+                <button class="btn btn--glass response-chip" type="button" data-response="time">I need a little time</button>
+                <button class="btn btn--glass response-chip" type="button" data-response="talk">We can talk when I’m ready</button>
+              </div>
+              <p class="response-message" id="responseMessage" aria-live="polite"></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==============================================================
+       FOOTER
+       ============================================================== -->
+  <footer class="footer">
+    <div class="container" data-reveal>
+      <button class="footer__heart" id="footerHeart" type="button" aria-label="Tap the heart three times for a small hidden note">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2 4.5 6 4.5c2.2 0 3.8 1.3 4.5 2.8.7-1.5 2.3-2.8 4.5-2.8 4 0 5.7 3.9 4 7.3C19.5 16.4 12 21 12 21Z"/></svg>
+      </button>
+      <p class="footer__line">Made with love, duas, accountability, and a sincere hope for peace — by Zaid, only for Shabana.</p>
+      <p class="footer__subline">Some stories deserve a softer next chapter.</p>
+      <p class="footer__easter" id="footerEaster">Doctor Sahiba, ur favourite patient’s permanent prescription: more patience, better listening, and one honest smile from uh.</p>
     </div>
-  </section>
+  </footer>
 
-</main>
+  <noscript>
+    <style>
+      .welcome { display: none !important; }
+      [data-reveal] { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
 
-<footer class="site-footer" id="footer">
-  <div class="container footer-inner" data-reveal>
-    <button type="button" class="footer-heart" id="footerHeart" aria-label="A small heart">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-10-9.2C.3 8.4 2 4.5 6 4.5c2.2 0 3.8 1.3 4.5 2.8.7-1.5 2.3-2.8 4.5-2.8 4 0 5.7 3.9 4 7.3C19.5 16.4 12 21 12 21z"/></svg>
-    </button>
-    <p class="footer-line">Made with love, duas, and countless little feelings — by Zaid, only for Shabana.</p>
-    <p class="footer-subline">Some stories begin quietly and still become the most beautiful ones.</p>
-    <p class="footer-easter-egg" id="footerEasterEgg" hidden>Doctor Sahiba, your favourite patient still has one permanent condition: smiling whenever you appear.</p>
-  </div>
-</footer>
+  <script>
+    (function () {
+      "use strict";
 
-<button type="button" class="music-pill" id="musicToggle" aria-pressed="false" aria-label="Play our song">
-  <span class="music-icon" aria-hidden="true">
-    <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-    <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
-  </span>
-  <span class="music-label">Our Song</span>
-</button>
+      var prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
 
-<button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
-</button>
+      function byId(id) { return document.getElementById(id); }
 
-<audio id="bgMusic" loop preload="metadata">
-  <source src="love-story.mp3" type="audio/mpeg">
-</audio>
-
-<noscript><style>.welcome-overlay{display:none!important;}</style></noscript>
-
-<script>
-(function(){
-  'use strict';
-  var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var isFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-
-  /* ---------- Particle helper (used by feelings + envelope) ---------- */
-  function spawnParticles(container, count, className){
-    if (prefersReducedMotion || !container) return;
-    for (var i = 0; i < count; i++){
-      (function(idx){
-        var el = document.createElement('span');
-        el.className = className;
-        var angle = Math.random() * Math.PI * 2;
-        var dist = 36 + Math.random() * 54;
-        el.style.setProperty('--tx', (Math.cos(angle) * dist).toFixed(1) + 'px');
-        el.style.setProperty('--ty', (Math.sin(angle) * dist).toFixed(1) + 'px');
-        el.style.animationDelay = (idx * 25) + 'ms';
-        container.appendChild(el);
-        el.addEventListener('animationend', function(){
-          if (el.parentNode) el.parentNode.removeChild(el);
-        });
-      })(i);
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', function(){
-    var overlay = document.getElementById('welcomeOverlay');
-    var openBtn = document.getElementById('openBtn');
-    var mainContent = document.getElementById('mainContent');
-    var audio = document.getElementById('bgMusic');
-    var musicToggle = document.getElementById('musicToggle');
-    var scrollProgressBar = document.getElementById('scrollProgressBar');
-    var backToTop = document.getElementById('backToTop');
-    var unlockBtn = document.getElementById('unlockBtn');
-    var feelingCard = document.getElementById('feelingCard');
-    var feelingText = document.getElementById('feelingText');
-    var feelingProgress = document.getElementById('feelingProgress');
-    var envelopeBtn = document.getElementById('envelopeBtn');
-    var finalMessage = document.getElementById('finalMessage');
-    var footerHeart = document.getElementById('footerHeart');
-    var footerEasterEgg = document.getElementById('footerEasterEgg');
-    var heroFrame = document.querySelector('.hero-image-frame');
-
-    /* ---------- Lock scroll while welcome overlay is up ---------- */
-    document.documentElement.classList.add('no-scroll');
-
-    /* ---------- Audio helpers ---------- */
-    function setMusicUIState(playing){
-      if (!musicToggle) return;
-      musicToggle.classList.toggle('is-playing', playing);
-      musicToggle.setAttribute('aria-pressed', String(playing));
-      musicToggle.setAttribute('aria-label', playing ? 'Pause our song' : 'Play our song');
-    }
-    function fadeInVolume(target, duration){
-      target = target || 0.3;
-      duration = duration || 1800;
-      if (!audio) return;
-      var steps = 24;
-      var stepTime = duration / steps;
-      var count = 0;
-      audio.volume = 0;
-      var iv = setInterval(function(){
-        count++;
-        audio.volume = Math.min(target, +(target * (count / steps)).toFixed(3));
-        if (count >= steps) clearInterval(iv);
-      }, stepTime);
-    }
-    function playAudio(){
-      if (!audio) return;
-      var p = audio.play();
-      if (p && typeof p.then === 'function'){
-        p.then(function(){ setMusicUIState(true); fadeInVolume(); })
-         .catch(function(){ setMusicUIState(false); });
-      } else {
-        setMusicUIState(true);
+      function spawnParticles(container, count) {
+        if (!container || prefersReducedMotion) return;
+        for (var i = 0; i < count; i += 1) {
+          var particle = document.createElement("span");
+          var angle = Math.random() * Math.PI * 2;
+          var distance = 44 + Math.random() * 72;
+          particle.className = "particle";
+          particle.style.setProperty("--x", (Math.cos(angle) * distance).toFixed(1) + "px");
+          particle.style.setProperty("--y", (Math.sin(angle) * distance).toFixed(1) + "px");
+          particle.style.animationDelay = (i * 24) + "ms";
+          container.appendChild(particle);
+          particle.addEventListener("animationend", function (event) {
+            if (event.currentTarget && event.currentTarget.parentNode) {
+              event.currentTarget.parentNode.removeChild(event.currentTarget);
+            }
+          }, { once: true });
+        }
       }
-    }
 
-    /* ---------- Welcome overlay dismissal ---------- */
-    if (openBtn && overlay){
-      openBtn.addEventListener('click', function handleOpen(){
-        playAudio();
-        overlay.classList.add('is-hidden');
-        if (mainContent) mainContent.classList.add('is-visible');
-        if (musicToggle) musicToggle.classList.add('is-visible');
-        document.documentElement.classList.remove('no-scroll');
-        window.setTimeout(function(){
-          if (overlay.parentNode) overlay.parentNode.removeChild(overlay);
-        }, 1300);
-        openBtn.removeEventListener('click', handleOpen);
-      });
-    } else {
-      document.documentElement.classList.remove('no-scroll');
-    }
+      document.addEventListener("DOMContentLoaded", function () {
+        var html = document.documentElement;
+        var overlay = byId("welcomeOverlay");
+        var openButton = byId("openWebsite");
+        var audio = byId("bgMusic");
+        var musicToggle = byId("musicToggle");
+        var scrollBar = byId("scrollBar");
+        var backToTop = byId("backToTop");
+        var heroPhoto = byId("heroPhoto");
 
-    /* ---------- Music toggle ---------- */
-    if (musicToggle){
-      musicToggle.addEventListener('click', function(){
-        if (!audio) return;
-        if (audio.paused){ playAudio(); }
-        else { audio.pause(); setMusicUIState(false); }
-      });
-    }
+        html.classList.add("no-scroll");
 
-    /* ---------- Scroll reveal ---------- */
-    var revealEls = document.querySelectorAll('[data-reveal]');
-    if (prefersReducedMotion || !('IntersectionObserver' in window)){
-      revealEls.forEach(function(el){ el.classList.add('is-visible'); });
-    } else {
-      var io = new IntersectionObserver(function(entries){
-        entries.forEach(function(entry){
-          if (entry.isIntersecting){
-            entry.target.classList.add('is-visible');
-            io.unobserve(entry.target);
+        /* ---------- typewriter ---------- */
+        var typeTarget = document.querySelector("[data-typewriter]");
+        if (typeTarget && !prefersReducedMotion) {
+          var fullText = typeTarget.textContent.trim();
+          typeTarget.textContent = "";
+          typeTarget.classList.add("is-typing");
+          var typeIndex = 0;
+          var typeTimer = window.setInterval(function () {
+            if (typeIndex >= fullText.length) {
+              window.clearInterval(typeTimer);
+              typeTarget.classList.remove("is-typing");
+              return;
+            }
+            typeTarget.textContent += fullText.charAt(typeIndex);
+            typeIndex += 1;
+          }, 34);
+        }
+
+        /* ---------- audio ---------- */
+        function updateMusicUI(isPlaying) {
+          if (!musicToggle) return;
+          musicToggle.classList.toggle("is-playing", isPlaying);
+          musicToggle.setAttribute("aria-pressed", String(isPlaying));
+          musicToggle.setAttribute("aria-label", isPlaying ? "Pause background music" : "Play background music");
+        }
+
+        function fadeAudio(targetVolume, duration) {
+          if (!audio) return;
+          var target = typeof targetVolume === "number" ? targetVolume : .28;
+          var totalDuration = duration || 1600;
+          var steps = 24;
+          var current = 0;
+          audio.volume = 0;
+          var timer = window.setInterval(function () {
+            current += 1;
+            audio.volume = Math.min(target, target * (current / steps));
+            if (current >= steps) window.clearInterval(timer);
+          }, totalDuration / steps);
+        }
+
+        function playMusic() {
+          if (!audio) return;
+          var result = audio.play();
+          if (result && typeof result.then === "function") {
+            result.then(function () {
+              updateMusicUI(true);
+              fadeAudio(.28, 1600);
+            }).catch(function () {
+              updateMusicUI(false);
+            });
           }
+        }
+
+        if (openButton && overlay) {
+          openButton.addEventListener("click", function handleOpen() {
+            playMusic();
+            overlay.classList.add("is-hidden");
+            html.classList.remove("no-scroll");
+            if (musicToggle) musicToggle.classList.add("is-visible");
+            window.setTimeout(function () {
+              if (overlay.parentNode) overlay.parentNode.removeChild(overlay);
+            }, 1250);
+            openButton.removeEventListener("click", handleOpen);
+          });
+        } else {
+          html.classList.remove("no-scroll");
+        }
+
+        if (musicToggle && audio) {
+          musicToggle.addEventListener("click", function () {
+            if (audio.paused) {
+              playMusic();
+            } else {
+              audio.pause();
+              updateMusicUI(false);
+            }
+          });
+          audio.addEventListener("pause", function () { updateMusicUI(false); });
+          audio.addEventListener("play", function () { updateMusicUI(true); });
+        }
+
+        /* ---------- reveal observer ---------- */
+        var revealElements = document.querySelectorAll("[data-reveal]");
+        if (prefersReducedMotion || !("IntersectionObserver" in window)) {
+          revealElements.forEach(function (element) { element.classList.add("is-visible"); });
+        } else {
+          var observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+              }
+            });
+          }, { threshold: .14, rootMargin: "0px 0px -45px 0px" });
+          revealElements.forEach(function (element) { observer.observe(element); });
+        }
+
+        /* ---------- scroll progress ---------- */
+        var scrollTicking = false;
+        function updateOnScroll() {
+          if (scrollTicking) return;
+          scrollTicking = true;
+          window.requestAnimationFrame(function () {
+            var doc = document.documentElement;
+            var scrollTop = doc.scrollTop || document.body.scrollTop;
+            var scrollable = Math.max(1, doc.scrollHeight - doc.clientHeight);
+            var percent = Math.min(100, Math.max(0, (scrollTop / scrollable) * 100));
+            if (scrollBar) scrollBar.style.width = percent + "%";
+            if (backToTop) backToTop.classList.toggle("is-visible", window.scrollY > window.innerHeight * .8);
+            scrollTicking = false;
+          });
+        }
+        window.addEventListener("scroll", updateOnScroll, { passive: true });
+        updateOnScroll();
+
+        if (backToTop) {
+          backToTop.addEventListener("click", function () {
+            window.scrollTo({ top: 0, behavior: prefersReducedMotion ? "auto" : "smooth" });
+          });
+        }
+
+        /* ---------- desktop photo tilt ---------- */
+        if (heroPhoto && finePointer && !prefersReducedMotion) {
+          heroPhoto.addEventListener("mousemove", function (event) {
+            var rect = heroPhoto.getBoundingClientRect();
+            var x = (event.clientX - rect.left) / rect.width - .5;
+            var y = (event.clientY - rect.top) / rect.height - .5;
+            heroPhoto.style.transform = "rotateY(" + (x * 7).toFixed(2) + "deg) rotateX(" + (y * -7).toFixed(2) + "deg)";
+          });
+          heroPhoto.addEventListener("mouseleave", function () { heroPhoto.style.transform = ""; });
+        }
+
+        /* ---------- cursor glow ---------- */
+        if (finePointer && !prefersReducedMotion) {
+          var glow = document.createElement("div");
+          var glowX = 0;
+          var glowY = 0;
+          var glowFrame = false;
+          glow.className = "cursor-glow";
+          glow.setAttribute("aria-hidden", "true");
+          document.body.appendChild(glow);
+          window.addEventListener("mousemove", function (event) {
+            glowX = event.clientX;
+            glowY = event.clientY;
+            if (glowFrame) return;
+            glowFrame = true;
+            window.requestAnimationFrame(function () {
+              glow.style.transform = "translate(" + glowX + "px," + glowY + "px) translate(-50%,-50%)";
+              glowFrame = false;
+            });
+          }, { passive: true });
+        }
+
+        /* ---------- miss carousel ---------- */
+        var missCards = Array.prototype.slice.call(document.querySelectorAll(".miss__card"));
+        var missPrev = byId("missPrev");
+        var missNext = byId("missNext");
+        var missIndex = 0;
+        function showMissCard(nextIndex) {
+          if (!missCards.length) return;
+          missIndex = (nextIndex + missCards.length) % missCards.length;
+          missCards.forEach(function (card, index) {
+            card.classList.toggle("is-active", index === missIndex);
+          });
+        }
+        if (missPrev) missPrev.addEventListener("click", function () { showMissCard(missIndex - 1); });
+        if (missNext) missNext.addEventListener("click", function () { showMissCard(missIndex + 1); });
+
+        /* ---------- honest feelings ---------- */
+        var feelingBox = byId("feelingBox");
+        var feelingText = byId("feelingText");
+        var feelingProgress = byId("feelingProgress");
+        var feelingButton = byId("feelingButton");
+        var feelingIndex = 0;
+        var feelings = [
+          "Even during silence, ur place in my heart does not become ordinary.",
+          "I miss uh, but I respect ur peace more than I want an instant reply.",
+          "ur happiness matters to me even when I am not the reason behind it.",
+          "I would rather understand ur hurt than rush to explain mine.",
+          "One difficult moment cannot erase every beautiful thing I have felt with uh.",
+          "I am learning that softness is not weakness; sometimes it is the strongest form of love.",
+          "I still smile at our little memories, even while wishing I had handled the difficult moment better.",
+          "I hope we can turn this silence into a gentler beginning.",
+          "Doctor Sahiba, ur favourite patient is finally taking the lesson called ‘listen properly.’",
+          "The feeling beneath every other feeling is simple: I care, I am sorry, and I hope we find our way back with more understanding."
+        ];
+
+        if (feelingButton && feelingBox && feelingText) {
+          feelingButton.addEventListener("click", function () {
+            feelingBox.classList.add("is-changing");
+            window.setTimeout(function () {
+              feelingText.textContent = feelings[feelingIndex];
+              if (feelingProgress) feelingProgress.textContent = "Feeling " + (feelingIndex + 1) + " of " + feelings.length;
+              feelingIndex = (feelingIndex + 1) % feelings.length;
+              feelingBox.classList.remove("is-changing");
+              spawnParticles(feelingBox, 8);
+            }, prefersReducedMotion ? 0 : 260);
+          });
+        }
+
+        /* ---------- optional video detection ---------- */
+        var videoSection = byId("videoMemory");
+        if (videoSection && window.fetch) {
+          var videoSource = videoSection.getAttribute("data-video-src");
+          if (videoSource) {
+            fetch(videoSource, { method: "HEAD", cache: "no-store" }).then(function (response) {
+              if (response.ok) videoSection.classList.add("is-available");
+            }).catch(function () {
+              /* File is optional; stay hidden when unavailable. */
+            });
+          }
+        }
+
+        /* ---------- envelope ---------- */
+        var envelopeButton = byId("envelopeButton");
+        var finalLetter = byId("finalLetter");
+        if (envelopeButton && finalLetter) {
+          envelopeButton.addEventListener("click", function () {
+            var opening = !envelopeButton.classList.contains("is-open");
+            envelopeButton.classList.toggle("is-open", opening);
+            envelopeButton.setAttribute("aria-expanded", String(opening));
+            if (opening) {
+              finalLetter.hidden = false;
+              window.requestAnimationFrame(function () { finalLetter.classList.add("is-visible"); });
+              spawnParticles(envelopeButton.parentElement, 16);
+            } else {
+              finalLetter.classList.remove("is-visible");
+              window.setTimeout(function () { finalLetter.hidden = true; }, prefersReducedMotion ? 0 : 560);
+            }
+          });
+        }
+
+        /* ---------- reassuring response chips ---------- */
+        var responseMessage = byId("responseMessage");
+        document.querySelectorAll(".response-chip").forEach(function (chip) {
+          chip.addEventListener("click", function () {
+            if (!responseMessage) return;
+            var responseType = chip.getAttribute("data-response");
+            responseMessage.textContent = responseType === "time"
+              ? "Take all the time uh need. I respect it, genuinely."
+              : "Whenever uh are ready, I’ll listen softly—without rushing or arguing.";
+          });
         });
-      }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
-      revealEls.forEach(function(el){ io.observe(el); });
-    }
 
-    /* ---------- Scroll progress + back-to-top (single throttled handler) ---------- */
-    var ticking = false;
-    function onScroll(){
-      if (ticking) return;
-      ticking = true;
-      window.requestAnimationFrame(function(){
-        var doc = document.documentElement;
-        var scrollTop = doc.scrollTop || document.body.scrollTop;
-        var scrollHeight = doc.scrollHeight - doc.clientHeight;
-        var pct = scrollHeight > 0 ? (scrollTop / scrollHeight) * 100 : 0;
-        if (scrollProgressBar) scrollProgressBar.style.width = pct + '%';
-        if (backToTop) backToTop.classList.toggle('is-visible', window.scrollY > window.innerHeight * 0.8);
-        ticking = false;
-      });
-    }
-    window.addEventListener('scroll', onScroll, { passive: true });
-    if (backToTop){
-      backToTop.addEventListener('click', function(){
-        window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
-      });
-    }
-
-    /* ---------- Hero tilt (desktop only) ---------- */
-    if (heroFrame && isFinePointer && !prefersReducedMotion){
-      heroFrame.addEventListener('mousemove', function(e){
-        var rect = heroFrame.getBoundingClientRect();
-        var px = (e.clientX - rect.left) / rect.width - 0.5;
-        var py = (e.clientY - rect.top) / rect.height - 0.5;
-        heroFrame.style.transform = 'rotateY(' + (px * 7).toFixed(2) + 'deg) rotateX(' + (py * -7).toFixed(2) + 'deg)';
-      });
-      heroFrame.addEventListener('mouseleave', function(){
-        heroFrame.style.transform = '';
-      });
-    }
-
-    /* ---------- Cursor glow (desktop only) ---------- */
-    if (isFinePointer && !prefersReducedMotion){
-      var glow = document.createElement('div');
-      glow.className = 'cursor-glow';
-      glow.setAttribute('aria-hidden', 'true');
-      document.body.appendChild(glow);
-      var gx = 0, gy = 0, rafPending = false;
-      window.addEventListener('mousemove', function(e){
-        gx = e.clientX; gy = e.clientY;
-        if (!rafPending){
-          rafPending = true;
-          window.requestAnimationFrame(function(){
-            glow.style.transform = 'translate(' + gx + 'px,' + gy + 'px) translate(-50%,-50%)';
-            rafPending = false;
+        /* ---------- footer easter egg ---------- */
+        var footerHeart = byId("footerHeart");
+        var footerEaster = byId("footerEaster");
+        if (footerHeart && footerEaster) {
+          var heartTaps = 0;
+          var heartTimer = null;
+          footerHeart.addEventListener("click", function () {
+            heartTaps += 1;
+            window.clearTimeout(heartTimer);
+            heartTimer = window.setTimeout(function () { heartTaps = 0; }, 1500);
+            if (heartTaps >= 3) {
+              footerEaster.classList.add("is-visible");
+              heartTaps = 0;
+            }
           });
         }
       });
-    }
-
-    /* ---------- Typewriter (single line, welcome screen) ---------- */
-    var typeTarget = document.querySelector('[data-typewriter]');
-    if (typeTarget && !prefersReducedMotion){
-      var full = typeTarget.textContent;
-      typeTarget.textContent = '';
-      typeTarget.classList.add('is-typing');
-      var ti = 0;
-      var typeIv = setInterval(function(){
-        typeTarget.textContent += full.charAt(ti);
-        ti++;
-        if (ti >= full.length){
-          clearInterval(typeIv);
-          typeTarget.classList.remove('is-typing');
-        }
-      }, 36);
-    }
-
-    /* ---------- Feelings unlock ---------- */
-    var feelings = [
-      "Some people enter your life as a moment. You slowly became a feeling I want to protect forever.",
-      "Your presence makes even ordinary days feel softer.",
-      "You are one of the few people whose happiness genuinely matters to my heart.",
-      "With you, even silence feels like a conversation.",
-      "I admire the softness in your heart and the strength behind your smile.",
-      "You never have to be perfect for me. Your real, simple self is already precious.",
-      "I pray that life always gives you reasons to smile as beautifully as you deserve.",
-      "Somewhere between our conversations and little jokes, you became my favourite part of the day."
-    ];
-    var finalFeeling = "And the most beautiful feeling of all? Knowing that this is only the beginning of our story.";
-    var feelingClicks = 0;
-
-    function renderFeeling(text, progressText){
-      if (!feelingText) return;
-      feelingText.textContent = text;
-      if (feelingProgress){
-        if (progressText){
-          feelingProgress.hidden = false;
-          feelingProgress.textContent = progressText;
-        } else {
-          feelingProgress.hidden = true;
-        }
-      }
-    }
-
-    if (unlockBtn && feelingCard){
-      unlockBtn.addEventListener('click', function(){
-        feelingCard.classList.add('is-fading');
-        window.setTimeout(function(){
-          var total = feelings.length;
-          var pos = feelingClicks % (total + 1);
-          if (pos < total){
-            renderFeeling(feelings[pos], 'Feeling ' + (pos + 1) + ' of ' + total);
-          } else {
-            renderFeeling(finalFeeling, null);
-          }
-          feelingClicks++;
-          feelingCard.classList.remove('is-fading');
-          spawnParticles(feelingCard, 5, 'sparkle');
-        }, prefersReducedMotion ? 0 : 260);
-      });
-    }
-
-    /* ---------- Envelope reveal ---------- */
-    if (envelopeBtn && finalMessage){
-      envelopeBtn.addEventListener('click', function(){
-        var opening = !envelopeBtn.classList.contains('is-open');
-        envelopeBtn.classList.toggle('is-open', opening);
-        envelopeBtn.setAttribute('aria-expanded', String(opening));
-        if (opening){
-          finalMessage.hidden = false;
-          window.requestAnimationFrame(function(){ finalMessage.classList.add('is-visible'); });
-          spawnParticles(envelopeBtn.parentElement, 14, 'burst');
-        } else {
-          finalMessage.classList.remove('is-visible');
-          window.setTimeout(function(){ finalMessage.hidden = true; }, prefersReducedMotion ? 0 : 500);
-        }
-      });
-    }
-
-    /* ---------- Footer heart easter egg (tap 3 times) ---------- */
-    if (footerHeart && footerEasterEgg){
-      var heartTaps = 0;
-      var heartTimer = null;
-      footerHeart.addEventListener('click', function(){
-        heartTaps++;
-        clearTimeout(heartTimer);
-        heartTimer = setTimeout(function(){ heartTaps = 0; }, 1400);
-        if (heartTaps >= 3){
-          footerEasterEgg.hidden = false;
-          window.requestAnimationFrame(function(){ footerEasterEgg.classList.add('is-visible'); });
-          heartTaps = 0;
-        }
-      });
-    }
-  });
-})();
-</script>
-
+    }());
+  </script>
 </body>
 </html>
